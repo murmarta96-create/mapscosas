@@ -1,0 +1,4 @@
+.env
+entrada/
+cartas/
+*.log

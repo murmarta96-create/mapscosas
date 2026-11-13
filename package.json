@@ -1,0 +1,14 @@
+{
+  "name": "caib-cartas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "bot": "node bot.mjs",
+    "plan": "node src/cli.mjs",
+    "enlaces": "node src/cli.mjs --run",
+    "cartas": "node src/cli.mjs --run --descargar-cartas",
+    "test": "node --test test/*.test.mjs"
+  }
+}
