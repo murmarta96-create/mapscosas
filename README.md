@@ -2,6 +2,8 @@
 
 Proyecto independiente en JavaScript, sin dependencias npm. Requiere **Node.js 22 o posterior** y una clave de **SerpApi**. No utiliza la API ni la clave de Google Cloud.
 
+El [archivo del chat](docs/ARCHIVO-DEL-CHAT.md) describe los datos, imágenes y scripts anteriores que también se conservan en este repositorio. El punto de entrada del bot actual sigue siendo `bot.mjs`.
+
 **Estado actual: preparado, sin búsquedas reales ni descargas de cartas ejecutadas.** Las pruebas utilizan datos ficticios. Ejecutar sin opciones solo genera archivos locales a partir del registro CAIB ya descargado.
 
 ## Configuración

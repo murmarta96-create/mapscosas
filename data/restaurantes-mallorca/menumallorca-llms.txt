@@ -1,0 +1,7 @@
+# MenuMallorca
+
+> Directorio de restaurantes de Mallorca con su carta y menú del día online: busca por zona y tipo de cocina, mira precios, fotos y reseñas.
+
+- [Directorio completo en Markdown](https://menumallorca.com/llms-full.txt): todos los restaurantes con zona, cocina, valoración, menú del día y contacto
+- [Mapa](https://menumallorca.com/mapa/)
+- [Web](https://menumallorca.com/)

@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://menumallorca.com/sitemap_index.xml
+
+# Corpus Markdown del directorio para agentes de IA (LLMs)
+# llms: https://menumallorca.com/llms.txt
+# llms-full: https://menumallorca.com/llms-full.txt
+Sitemap: https://menumallorca.com/directorio-cocina-zona.xml

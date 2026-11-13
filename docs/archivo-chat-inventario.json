@@ -1,0 +1,648 @@
+{
+  "generado_el": "2026-11-13T14:55:37.541Z",
+  "alcance": "Material previo del chat; sin configuración ni credenciales; no se han realizado nuevas extracciones.",
+  "snapshots_html": "Scripts ejecutables y campos de sesión retirados; JSON-LD y HTML de consulta conservados.",
+  "redacciones": 0,
+  "archivos": [
+    {
+      "archivo": "scripts/cruzar-catalogo-uco.mjs",
+      "bytes": 6826
+    },
+    {
+      "archivo": "scripts/enriquecer-directorios.mjs",
+      "bytes": 7565
+    },
+    {
+      "archivo": "scripts/preparar-enriquecimiento.mjs",
+      "bytes": 15311
+    },
+    {
+      "archivo": "scripts/recopilar-cartas.mjs",
+      "bytes": 6491
+    },
+    {
+      "archivo": "scripts/recopilar-qrcarta.mjs",
+      "bytes": 2555
+    },
+    {
+      "archivo": "scripts/restaurantes-mallorca.mjs",
+      "bytes": 8861
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/manhattan-1.png",
+      "bytes": 690056
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/manhattan-2.png",
+      "bytes": 919096
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/manhattan-3.png",
+      "bytes": 810323
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/manhattan-4.png",
+      "bytes": 935868
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/manhattan-5.png",
+      "bytes": 921311
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/manhattan-6.png",
+      "bytes": 676049
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/manhattan-7.png",
+      "bytes": 841807
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/son-sabater-cena-es-1.png",
+      "bytes": 158684
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/son-sabater-cena-es-2.png",
+      "bytes": 149752
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/son-sabater-cena-es-3.png",
+      "bytes": 174038
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/son-sabater-cena-es-4.png",
+      "bytes": 103517
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/son-sabater-cena-es-5.png",
+      "bytes": 116135
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/son-sabater-cena-es-6.png",
+      "bytes": 181067
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/son-sabater-cena-es-7.png",
+      "bytes": 49297
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas/son-sabater-cena-es.png",
+      "bytes": 1359170
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cartas-recopiladas-web.json",
+      "bytes": 1046095
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/catalogo-uco-2026.json",
+      "bytes": 38951
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/cola-recopilacion.json",
+      "bytes": 710517
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/enriquecimiento.json",
+      "bytes": 50999
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/fuente-caib.geojson",
+      "bytes": 6280256
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/la-poblana-extraido.json",
+      "bytes": 1424
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/manhattan-carta.html",
+      "bytes": 256478
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/menumallorca-corpus.txt",
+      "bytes": 817932
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/menumallorca-directorio-enriquecido.json",
+      "bytes": 1998847
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/menumallorca-directorio.json",
+      "bytes": 1050076
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/menumallorca-llms.txt",
+      "bytes": 394
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/menumallorca-mapa.html",
+      "bytes": 72666
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/menumallorca-marina.html",
+      "bytes": 122098
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/menumallorca-robots.txt",
+      "bytes": 335
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/muestra-enriquecida.json",
+      "bytes": 227998
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/oportunidades-uco.json",
+      "bytes": 77752
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/00ddbc6bed846f028725.html",
+      "bytes": 122854
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/016336752cf7ea88f7c7.html",
+      "bytes": 120568
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/03be1051e8387618ab81.html",
+      "bytes": 121234
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/0959d414939cec305591.html",
+      "bytes": 122098
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/0a03df2080cd6ed63921.html",
+      "bytes": 27858
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/1357e7a9310aba286910.html",
+      "bytes": 122893
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/14974f901617421a33db.html",
+      "bytes": 28090
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/1745337fb3ffd7318060.html",
+      "bytes": 26787
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/1752ead95d042d92f478.html",
+      "bytes": 27283
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/1b3cbc8455ce2d7c434e.html",
+      "bytes": 27304
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/1b4cee2c38b3016060d5.html",
+      "bytes": 121582
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/1c0c8891ab395c408c33.html",
+      "bytes": 27614
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/1c8000eb52498f53b6cd.html",
+      "bytes": 122078
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/1d9bdd5c00cb1a9bddd7.html",
+      "bytes": 26865
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/1eb6362fad2c4e78510d.html",
+      "bytes": 27324
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/1fcc0881f603c14adbc5.html",
+      "bytes": 29061
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/218262ce80ebb5e30709.html",
+      "bytes": 27782
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/2384914c1e39efb557d2.html",
+      "bytes": 34022
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/2879eb2dd4cbd6f8fb18.html",
+      "bytes": 31606
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/29b4fd3c81ed75316f0a.html",
+      "bytes": 35041
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/2cc33045b013ed67c08a.html",
+      "bytes": 30934
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/30c75a62c02faf142c23.html",
+      "bytes": 119931
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/38c3067e0f08b96bee53.html",
+      "bytes": 119099
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/3938c3893a8531896761.html",
+      "bytes": 27335
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/3a0a3f14876dcfa9284d.html",
+      "bytes": 34378
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/4517274a78dc86aabe7f.html",
+      "bytes": 27583
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/514679f6188937b045bb.html",
+      "bytes": 30512
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/522633d3ea553074e10b.html",
+      "bytes": 29575
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/527a0314e7d9f3e38c88.html",
+      "bytes": 26784
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/537a3d05ffa5ecb243cd.html",
+      "bytes": 120196
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/54ae055e70cbaa4506d7.html",
+      "bytes": 27527
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/558cfb91e5c3e7534dfc.html",
+      "bytes": 28452
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/5735fe651c64ec4259f5.html",
+      "bytes": 118726
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/5b0b14f8ac43e055a743.html",
+      "bytes": 120747
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/5b6ec4ba577d2f5dcfd6.html",
+      "bytes": 27365
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/5e2d73a6d4326a2617dc.html",
+      "bytes": 122852
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/5e2df90334bbf80f3fe8.html",
+      "bytes": 28588
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/6025c593e566ccfb6cf1.html",
+      "bytes": 26877
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/62d1473ac21cab34f335.html",
+      "bytes": 121610
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/640a23f0168fcf150c1b.html",
+      "bytes": 39365
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/6a247d4a4d9ef2ea8106.html",
+      "bytes": 118467
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/6d169d4f8eccdf7a224f.html",
+      "bytes": 28404
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/71dcd9abcf23c9d6f82c.html",
+      "bytes": 27678
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/791f7aaf2948afb237d1.html",
+      "bytes": 122376
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/79f77e2b3eda8a47fae3.html",
+      "bytes": 121111
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/7a145da1e737a9f61916.html",
+      "bytes": 120530
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/7a8ccf1e7556f99dde90.html",
+      "bytes": 27077
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/7bd1cbf67290af73d854.html",
+      "bytes": 121407
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/7c82d89c0d31ef3fc37f.html",
+      "bytes": 120952
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/7d008a6926e4b19ee582.html",
+      "bytes": 27585
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/7d241c105134f3783a92.html",
+      "bytes": 28031
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/7d943222395e3d6d669b.html",
+      "bytes": 122666
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/82d6f688b2d505e19883.html",
+      "bytes": 120366
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/82de0f136613ca427a93.html",
+      "bytes": 123994
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/84eaed3d4b1dfcbb7814.html",
+      "bytes": 31118
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/8727c4d15e65b00e2b08.html",
+      "bytes": 120107
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/8888b4a9ed4a24938d7f.html",
+      "bytes": 119942
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/895de2a130a0af7fab9b.html",
+      "bytes": 27642
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/8a95378a9dcd6f86de45.html",
+      "bytes": 120312
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/8c9d618f6f42e2c87ed1.html",
+      "bytes": 27547
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/8fd6457a8899eaa08aab.html",
+      "bytes": 29802
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/91177be4ca5083aa1d9a.html",
+      "bytes": 26902
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/9151d84abddc97cffb8b.html",
+      "bytes": 121238
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/95431976dd40806f9c10.html",
+      "bytes": 26879
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/976793a7fd1e63684d5b.html",
+      "bytes": 28347
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/9a3e4d81d5e211901565.html",
+      "bytes": 27136
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/9efb74e532c1ff93eadd.html",
+      "bytes": 29070
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/9f0f194ca0617da90f52.html",
+      "bytes": 120668
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/9ffd730f6e87e40eacff.html",
+      "bytes": 121389
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/a5e3f7aeb2bc03a01401.html",
+      "bytes": 121279
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/a6cd35dd920248c31960.html",
+      "bytes": 120298
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/a841675f5892cb69783d.html",
+      "bytes": 121522
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/a96189ef8357a6e5242f.html",
+      "bytes": 120023
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/ad291fd906f1c7bbc4d2.html",
+      "bytes": 26794
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/af3534cf97edd3a015da.html",
+      "bytes": 30828
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/b046f887be5e9639fde4.html",
+      "bytes": 30242
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/b0c6b9a0569032068a30.html",
+      "bytes": 27639
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/b310a6e774a6d40d9e2f.html",
+      "bytes": 30652
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/b336b4cd750e7f8d07d6.html",
+      "bytes": 27063
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/b3615f4b9736d987cfa7.html",
+      "bytes": 118431
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/b70e958980162ab83396.html",
+      "bytes": 31089
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/b8938ad2c884d789e1cf.html",
+      "bytes": 31789
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/badde1d585ccd878c1e5.html",
+      "bytes": 120434
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/bc8f8cd52e1b0f339ed1.html",
+      "bytes": 35404
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/be9265f38f5f5a588b29.html",
+      "bytes": 122084
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/c4acfca6254b229af794.html",
+      "bytes": 27800
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/c53a49d7ba74af2bfbae.html",
+      "bytes": 119311
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/c65e6e3ec69fe2c3584f.html",
+      "bytes": 27898
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/c76dc1edf6e28aee58bc.html",
+      "bytes": 27850
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/ca3b6c3d32a0fd135e6e.html",
+      "bytes": 27272
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/ce85496fb182c73ad714.html",
+      "bytes": 123273
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/d9cc7041dcf87c09d92d.html",
+      "bytes": 121430
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/ddb740018f2ba53ce070.html",
+      "bytes": 123802
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/e0b0d0d24006d2dd1aef.html",
+      "bytes": 120261
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/e3180ead785fccd72bb5.html",
+      "bytes": 34345
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/e3775b5d5c20c8ac4f17.html",
+      "bytes": 119039
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/e47c6b18287d66f44068.html",
+      "bytes": 35260
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/e4c2ba720aa1ea4903fb.html",
+      "bytes": 27151
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/e8512e4f81c4f61e4860.html",
+      "bytes": 120778
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/ec23cc236ff827900ebe.html",
+      "bytes": 29927
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/f0ba153edc32eb7aef61.html",
+      "bytes": 27608
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/f0ecbc277647ab2775a1.html",
+      "bytes": 27257
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/f0f2381e03d74cd75316.html",
+      "bytes": 27524
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/f292e0333685146ac15e.html",
+      "bytes": 120954
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/f31bb178a6d22323539f.html",
+      "bytes": 27450
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/f8d29774e46aa85d463b.html",
+      "bytes": 29113
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/f9aad6b1511d8073a156.html",
+      "bytes": 27512
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/paginas/fd443fd3607d79d17314.html",
+      "bytes": 29027
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/qrcarta/2701.html",
+      "bytes": 27141
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/qrcarta/408.html",
+      "bytes": 44348
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/qrcarta/4162.html",
+      "bytes": 32429
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/qrcarta/5686.html",
+      "bytes": 38462
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/qrcarta/7385.html",
+      "bytes": 23175
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/qrcarta/directorio.html",
+      "bytes": 60304
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/qrcarta-cartas.json",
+      "bytes": 48480
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/qrcarta-sonora.html",
+      "bytes": 48138
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/recurso-caib.json",
+      "bytes": 816
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/restaurantes-mallorca.json",
+      "bytes": 29125542
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/restaurantes-mallorca.jsonl",
+      "bytes": 29043226
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/resumen.json",
+      "bytes": 2248
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/sa-pobla-y-alrededores.json",
+      "bytes": 4245154
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/thefork-alrededores.json",
+      "bytes": 41362
+    },
+    {
+      "archivo": "data/restaurantes-mallorca/thefork-o96-extraido.json",
+      "bytes": 8503
+    }
+  ]
+}

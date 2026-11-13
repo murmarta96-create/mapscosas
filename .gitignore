@@ -1,4 +1,12 @@
 .env
-entrada/
-cartas/
+.env.*
+!.env.example
+node_modules/
+credentials/
+secrets/
+*.pem
+*.key
+*.part
+*.tmp
+*.lock
 *.log
