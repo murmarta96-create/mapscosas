@@ -1,7 +1,7 @@
 {
   "fuente": "CAIB",
-  "generado_el": "2026-11-14T14:35:10.861Z",
-  "total": 10764,
+  "generado_el": "2026-11-14T14:49:27.891Z",
+  "total": 10718,
   "registros": [
     {
       "version": 2,
@@ -290777,42 +290777,6 @@
     },
     {
       "version": 2,
-      "id_caib": "H/614",
-      "carpeta": "H%2F614",
-      "nombre_caib": "LLABRES",
-      "direccion_caib": "Carrer CONSTITUCIO, 6. 07400 ALCÚDIA, Mallorca",
-      "municipio_caib": "ALCÚDIA",
-      "consulta": "Restaurante Fonda Llabrés Carrer CONSTITUCIO, 6. 07400 ALCÚDIA, Mallorca ALCÚDIA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Fonda%20Llabr%C3%A9s%20Carrer%20CONSTITUCIO%2C%206.%2007400%20ALC%C3%9ADIA%2C%20Mallorca%20ALC%C3%9ADIA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer CONSTITUCIO",
-      "numero": "6",
-      "codigo_postal": "07400",
-      "localidad": "Alcúdia",
-      "coordenadas": {
-        "latitude": 39.85329055486632,
-        "longitude": 3.121836121645474
-      },
-      "tipo": "Fonda",
-      "estado_caib": "Alta",
-      "web": "https://fondallabres.com/restaurante-fonda-llabres/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Restaurante Fonda Llabrés"
-      ],
-      "registros_restauracion": [
-        "R/2456"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "H/1333",
       "carpeta": "H%2F1333",
       "nombre_caib": "MORE",
@@ -290950,39 +290914,6 @@
     },
     {
       "version": 2,
-      "id_caib": "AG/370",
-      "carpeta": "AG%2F370",
-      "nombre_caib": "TREURER",
-      "direccion_caib": "Carretera Llucmajor-Algaida, km, 5,7. 07210 ALGAIDA, Mallorca",
-      "municipio_caib": "ALGAIDA",
-      "consulta": "Qanat de Treurer Carretera Llucmajor-Algaida, km, 5,7. 07210 ALGAIDA, Mallorca ALGAIDA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Qanat%20de%20Treurer%20Carretera%20Llucmajor-Algaida%2C%20km%2C%205%2C7.%2007210%20ALGAIDA%2C%20Mallorca%20ALGAIDA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carretera Llucmajor-Algaida, km, 5,7",
-      "numero": null,
-      "codigo_postal": "07210",
-      "localidad": "Algaida",
-      "coordenadas": null,
-      "tipo": "Agroturisme",
-      "estado_caib": "Alta",
-      "web": "https://treurer.com/restaurante-treurer/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Qanat de Treurer"
-      ],
-      "registros_restauracion": [
-        "R/7368"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "H/2828",
       "carpeta": "H%2F2828",
       "nombre_caib": "MON PORT",
@@ -291010,211 +290941,6 @@
       "web": "https://monhotels.com/mon-port-hotel-spa/",
       "estado_carta": null,
       "pdf_carta": null
-    },
-    {
-      "version": 2,
-      "id_caib": "HR/17",
-      "carpeta": "HR%2F17",
-      "nombre_caib": "CARROSSA HOTEL - SPA - VILLAS",
-      "direccion_caib": "Polígon 8, PARC 1. 07570 ARTÀ, Mallorca",
-      "municipio_caib": "ARTÀ",
-      "consulta": "Carrossa Polígon 8, PARC 1. 07570 ARTÀ, Mallorca ARTÀ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Carrossa%20Pol%C3%ADgon%208%2C%20PARC%201.%2007570%20ART%C3%80%2C%20Mallorca%20ART%C3%80%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Polígon 8, PARC 1",
-      "numero": null,
-      "codigo_postal": "07570",
-      "localidad": "Artà",
-      "coordenadas": {
-        "latitude": 39.683044984139165,
-        "longitude": 3.2939309973380744
-      },
-      "tipo": "Hotel rural",
-      "estado_caib": "Alta",
-      "web": "https://www.carrossa.com/es/restaurantes",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Carrossa",
-        "Bistró Badia"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/2832",
-      "carpeta": "H%2F2832",
-      "nombre_caib": "ES BLAU DES NORD",
-      "direccion_caib": "PLA DE MAR, S/N, S/N. 07579 Colònia De Sant Pere, ARTÀ, Mallorca",
-      "municipio_caib": "ARTÀ",
-      "consulta": "Restaurante Es Blau des Nord PLA DE MAR, S/N, S/N. 07579 Colònia De Sant Pere, ARTÀ, Mallorca ARTÀ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Es%20Blau%20des%20Nord%20PLA%20DE%20MAR%2C%20S%2FN%2C%20S%2FN.%2007579%20Col%C3%B2nia%20De%20Sant%20Pere%2C%20ART%C3%80%2C%20Mallorca%20ART%C3%80%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "PLA DE MAR",
-      "numero": null,
-      "codigo_postal": "07579",
-      "localidad": "Colònia De Sant Pere",
-      "coordenadas": {
-        "latitude": 39.733303678826786,
-        "longitude": 3.2617857137020447
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.esblaudesnord.com/fr/restaurant/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Restaurante Es Blau des Nord"
-      ],
-      "registros_restauracion": [
-        "R/7371"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "AG/362",
-      "carpeta": "AG%2F362",
-      "nombre_caib": "ES RACÓ D´ARTÀ",
-      "direccion_caib": "Carretera Cala Torta - Artà, km., 1,6. 07570 ARTÀ, Mallorca",
-      "municipio_caib": "ARTÀ",
-      "consulta": "Beni Axir Carretera Cala Torta - Artà, km., 1,6. 07570 ARTÀ, Mallorca ARTÀ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Beni%20Axir%20Carretera%20Cala%20Torta%20-%20Art%C3%A0%2C%20km.%2C%201%2C6.%2007570%20ART%C3%80%2C%20Mallorca%20ART%C3%80%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carretera Cala Torta - Artà, km., 1,6",
-      "numero": null,
-      "codigo_postal": "07570",
-      "localidad": "Artà",
-      "coordenadas": null,
-      "tipo": "Agroturisme",
-      "estado_caib": "Alta",
-      "web": "https://www.esracodarta.com/restaurante",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Beni Axir"
-      ],
-      "registros_restauracion": [
-        "CC/50"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/3003",
-      "carpeta": "H%2F3003",
-      "nombre_caib": "FORN NOU",
-      "direccion_caib": "Carrer CENTRE, 7. 07570 ARTÀ, Mallorca",
-      "municipio_caib": "ARTÀ",
-      "consulta": "Restaurante Es Forn Nou Carrer CENTRE, 7. 07570 ARTÀ, Mallorca ARTÀ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Es%20Forn%20Nou%20Carrer%20CENTRE%2C%207.%2007570%20ART%C3%80%2C%20Mallorca%20ART%C3%80%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer CENTRE",
-      "numero": "7",
-      "codigo_postal": "07570",
-      "localidad": "Artà",
-      "coordenadas": {
-        "latitude": 39.69442887467731,
-        "longitude": 3.351742844075448
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://fornnou-arta.com/es/restaurante",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Restaurante Es Forn Nou"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "AG/190",
-      "carpeta": "AG%2F190",
-      "nombre_caib": "SA DUAIA D´ABAIX",
-      "direccion_caib": "Polígon 6 Parcel·la 3. 07570 ARTÀ, Mallorca",
-      "municipio_caib": "ARTÀ",
-      "consulta": "Restaurante Sa Duaia Polígon 6 Parcel·la 3. 07570 ARTÀ, Mallorca ARTÀ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Sa%20Duaia%20Pol%C3%ADgon%206%20Parcel%C2%B7la%203.%2007570%20ART%C3%80%2C%20Mallorca%20ART%C3%80%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Polígon 6 Parcel·la 3",
-      "numero": null,
-      "codigo_postal": "07570",
-      "localidad": "Artà",
-      "coordenadas": {
-        "latitude": 39.741549927195756,
-        "longitude": 3.404511874761377
-      },
-      "tipo": "Agroturisme",
-      "estado_caib": "Alta",
-      "web": "https://www.saduaia.com/es/servicios/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Restaurante Sa Duaia"
-      ],
-      "registros_restauracion": [
-        "R/5506"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "AG/145",
-      "carpeta": "AG%2F145",
-      "nombre_caib": "SON CARDAIX",
-      "direccion_caib": "10, PARCEL.LA 28, S/N. 07570 ARTÀ, Mallorca",
-      "municipio_caib": "ARTÀ",
-      "consulta": "Restaurante Son Cardaix 10, PARCEL.LA 28, S/N. 07570 ARTÀ, Mallorca ARTÀ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Son%20Cardaix%2010%2C%20PARCEL.LA%2028%2C%20S%2FN.%2007570%20ART%C3%80%2C%20Mallorca%20ART%C3%80%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "10",
-      "numero": null,
-      "codigo_postal": "07570",
-      "localidad": "Artà",
-      "coordenadas": {
-        "latitude": 39.65809893569304,
-        "longitude": 3.3222162176547934
-      },
-      "tipo": "Agroturisme",
-      "estado_caib": "Alta",
-      "web": "https://www.soncardaix.com/gastronomia/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Restaurante Son Cardaix"
-      ]
     },
     {
       "version": 2,
@@ -291377,42 +291103,6 @@
     },
     {
       "version": 2,
-      "id_caib": "H/424",
-      "carpeta": "H%2F424",
-      "nombre_caib": "BENDINAT",
-      "direccion_caib": "Carrer ANDRÉS FERRET SOBRAL, 1. 07181 Portals Nous, CALVIÀ, Mallorca",
-      "municipio_caib": "CALVIÀ",
-      "consulta": "Las Terrazas de Bendinat Carrer ANDRÉS FERRET SOBRAL, 1. 07181 Portals Nous, CALVIÀ, Mallorca CALVIÀ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Las%20Terrazas%20de%20Bendinat%20Carrer%20ANDR%C3%89S%20FERRET%20SOBRAL%2C%201.%2007181%20Portals%20Nous%2C%20CALVI%C3%80%2C%20Mallorca%20CALVI%C3%80%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer ANDRÉS FERRET SOBRAL",
-      "numero": "1",
-      "codigo_postal": "07181",
-      "localidad": "Portals Nous",
-      "coordenadas": {
-        "latitude": 39.53237654482667,
-        "longitude": 2.5804036601873483
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://hotelbendinat.com/restaurante/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Las Terrazas de Bendinat"
-      ],
-      "registros_restauracion": [
-        "R/4897"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "H/615",
       "carpeta": "H%2F615",
       "nombre_caib": "CALA FORNELLS",
@@ -291509,41 +291199,6 @@
     },
     {
       "version": 2,
-      "id_caib": "HR/40",
-      "carpeta": "HR%2F40",
-      "nombre_caib": "CASTELL SON CLARET",
-      "direccion_caib": "Carretera ES CAPDELLÀ-GALILEA, KM. 1,5. 07196 Capdellà (El), CALVIÀ, Mallorca",
-      "municipio_caib": "CALVIÀ",
-      "consulta": "Olivera Carretera ES CAPDELLÀ-GALILEA, KM. 1,5. 07196 Capdellà (El), CALVIÀ, Mallorca CALVIÀ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Olivera%20Carretera%20ES%20CAPDELL%C3%80-GALILEA%2C%20KM.%201%2C5.%2007196%20Capdell%C3%A0%20(El)%2C%20CALVI%C3%80%2C%20Mallorca%20CALVI%C3%80%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carretera ES CAPDELLÀ-GALILEA, KM. 1,5",
-      "numero": null,
-      "codigo_postal": "07196",
-      "localidad": "Capdellà (El)",
-      "coordenadas": null,
-      "tipo": "Hotel rural",
-      "estado_caib": "Alta",
-      "web": "https://www.castellsonclaret.com/hotel-de-lujo-en-mallorca-castell-son-claret/faqs",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Olivera",
-        "Sa Clastra"
-      ],
-      "registros_restauracion": [
-        "R/7163",
-        "R/7164"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "H/835",
       "carpeta": "H%2F835",
       "nombre_caib": "FLAMBOYAN",
@@ -291637,47 +291292,6 @@
     },
     {
       "version": 2,
-      "id_caib": "H/1527",
-      "carpeta": "H%2F1527",
-      "nombre_caib": "Mandarín Oriental Punta Negra Mallorca",
-      "direccion_caib": "Carrer Punta Negra, 10. 07181 Costa D´En Blanes, CALVIÀ, Mallorca",
-      "municipio_caib": "CALVIÀ",
-      "consulta": "Leppoc Carrer Punta Negra, 10. 07181 Costa D´En Blanes, CALVIÀ, Mallorca CALVIÀ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Leppoc%20Carrer%20Punta%20Negra%2C%2010.%2007181%20Costa%20D%C2%B4En%20Blanes%2C%20CALVI%C3%80%2C%20Mallorca%20CALVI%C3%80%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer Punta Negra",
-      "numero": "10",
-      "codigo_postal": "07181",
-      "localidad": "Costa D´En Blanes",
-      "coordenadas": null,
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.mandarinoriental.com/es-es/mallorca/punta-negra/dine",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Leppoc",
-        "Leña Mallorca",
-        "Jacinta",
-        "Thalos",
-        "Matsuhisa"
-      ],
-      "registros_restauracion": [
-        "R/7522",
-        "R/7523",
-        "R/7524",
-        "R/7525",
-        "R/7526"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "HA/2575",
       "carpeta": "HA%2F2575",
       "nombre_caib": "Marsenses Rosa del Mar Hotel & Apartamentos",
@@ -291738,36 +291352,6 @@
     },
     {
       "version": 2,
-      "id_caib": "H/1865",
-      "carpeta": "H%2F1865",
-      "nombre_caib": "NEPTUNO",
-      "direccion_caib": "Carrer ROSER, 2. 07160 Peguera, CALVIÀ, Mallorca",
-      "municipio_caib": "CALVIÀ",
-      "consulta": "NEPTUNO Carrer ROSER, 2. 07160 Peguera, CALVIÀ, Mallorca CALVIÀ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=NEPTUNO%20Carrer%20ROSER%2C%202.%2007160%20Peguera%2C%20CALVI%C3%80%2C%20Mallorca%20CALVI%C3%80%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer ROSER",
-      "numero": "2",
-      "codigo_postal": "07160",
-      "localidad": "Peguera",
-      "coordenadas": {
-        "latitude": 39.537513611064774,
-        "longitude": 2.4479851092310514
-      },
-      "tipo": "Hostal residència",
-      "estado_caib": "Alta",
-      "web": "https://www.neptunopaguera.com/",
-      "estado_carta": null,
-      "pdf_carta": null
-    },
-    {
-      "version": 2,
       "id_caib": "HA/2591",
       "carpeta": "HA%2F2591",
       "nombre_caib": "PAGUERA BEACH",
@@ -291797,42 +291381,6 @@
       "pdf_carta": null,
       "registros_restauracion": [
         "R/3425"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/277",
-      "carpeta": "H%2F277",
-      "nombre_caib": "PAGUERA TREFF BOUTIQUE HOTEL",
-      "direccion_caib": "Avinguda DE PEGUERA, 31. 07160 Peguera, CALVIÀ, Mallorca",
-      "municipio_caib": "CALVIÀ",
-      "consulta": "Treff Restaurant Avinguda DE PEGUERA, 31. 07160 Peguera, CALVIÀ, Mallorca CALVIÀ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Treff%20Restaurant%20Avinguda%20DE%20PEGUERA%2C%2031.%2007160%20Peguera%2C%20CALVI%C3%80%2C%20Mallorca%20CALVI%C3%80%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Avinguda DE PEGUERA",
-      "numero": "31",
-      "codigo_postal": "07160",
-      "localidad": "Peguera",
-      "coordenadas": {
-        "latitude": 39.53776004905102,
-        "longitude": 2.4493696742450854
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.pagueratreff-boutiquehotel.com/es/gastronomia/treff-restaurant/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Treff Restaurant"
-      ],
-      "registros_restauracion": [
-        "R/2382"
       ]
     },
     {
@@ -292057,42 +291605,6 @@
     },
     {
       "version": 2,
-      "id_caib": "HR/1",
-      "carpeta": "HR%2F1",
-      "nombre_caib": "MONNABER NOU",
-      "direccion_caib": "MONNABER NOU, S/N, APARTAT DE CORREUS 259, S/N. 07310 CAMPANET, Mallorca",
-      "municipio_caib": "CAMPANET",
-      "consulta": "Es Mirador de Monnàber MONNABER NOU, S/N, APARTAT DE CORREUS 259, S/N. 07310 CAMPANET, Mallorca CAMPANET Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Es%20Mirador%20de%20Monn%C3%A0ber%20MONNABER%20NOU%2C%20S%2FN%2C%20APARTAT%20DE%20CORREUS%20259%2C%20S%2FN.%2007310%20CAMPANET%2C%20Mallorca%20CAMPANET%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "MONNABER NOU",
-      "numero": null,
-      "codigo_postal": "07310",
-      "localidad": "Campanet",
-      "coordenadas": {
-        "latitude": 39.792867390731395,
-        "longitude": 2.9517535386577323
-      },
-      "tipo": "Hotel rural",
-      "estado_caib": "Alta",
-      "web": "https://monnaber.com/es/gastronomia-hotel-rural-restaurante-restaurante-con-vistas-gastronomia-mallorca-restaurante-con-terraza/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Es Mirador de Monnàber"
-      ],
-      "registros_restauracion": [
-        "R/4535"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "AG/323",
       "carpeta": "AG%2F323",
       "nombre_caib": "EL GALLICANT",
@@ -292149,73 +291661,6 @@
       ],
       "registros_restauracion": [
         "R/7336"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/2267",
-      "carpeta": "H%2F2267",
-      "nombre_caib": "BELL PORT",
-      "direccion_caib": "CALA AGULLA, 83. 07590 Cala Rajada, CAPDEPERA, Mallorca",
-      "municipio_caib": "CAPDEPERA",
-      "consulta": "BELL PORT CALA AGULLA, 83. 07590 Cala Rajada, CAPDEPERA, Mallorca CAPDEPERA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=BELL%20PORT%20CALA%20AGULLA%2C%2083.%2007590%20Cala%20Rajada%2C%20CAPDEPERA%2C%20Mallorca%20CAPDEPERA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "CALA AGULLA",
-      "numero": "83",
-      "codigo_postal": "07590",
-      "localidad": "Cala Rajada",
-      "coordenadas": {
-        "latitude": 39.69703116581444,
-        "longitude": 3.4273579135649506
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://hotelbellport.com/es/gastronomia/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "registros_restauracion": [
-        "R/43"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "HR/27",
-      "carpeta": "HR%2F27",
-      "nombre_caib": "CAN SIMONETA",
-      "direccion_caib": "Carretera ARTÀ-CANYAMEL KM 8, S/N. 07589 Canyamel, CAPDEPERA, Mallorca",
-      "municipio_caib": "CAPDEPERA",
-      "consulta": "Can Simoneta La Terraza Carretera ARTÀ-CANYAMEL KM 8, S/N. 07589 Canyamel, CAPDEPERA, Mallorca CAPDEPERA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Can%20Simoneta%20La%20Terraza%20Carretera%20ART%C3%80-CANYAMEL%20KM%208%2C%20S%2FN.%2007589%20Canyamel%2C%20CAPDEPERA%2C%20Mallorca%20CAPDEPERA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carretera ARTÀ-CANYAMEL KM 8, S/N",
-      "numero": null,
-      "codigo_postal": "07589",
-      "localidad": "Canyamel",
-      "coordenadas": {
-        "latitude": 39.64405151496057,
-        "longitude": 3.4332927458955615
-      },
-      "tipo": "Hotel rural",
-      "estado_caib": "Alta",
-      "web": "https://www.torredecanyamel.com/es/gastronomia/can-simoneta/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Can Simoneta La Terraza",
-        "Can Simoneta Gastronòmic"
       ]
     },
     {
@@ -292457,40 +291902,6 @@
     },
     {
       "version": 2,
-      "id_caib": "HR/34",
-      "carpeta": "HR%2F34",
-      "nombre_caib": "CAP ROCAT",
-      "direccion_caib": "BATERIAS 8 I 9. CAP ENDERROCAT, S/N. 07620 LLUCMAJOR, Mallorca",
-      "municipio_caib": "LLUCMAJOR",
-      "consulta": "La Fortaleza BATERIAS 8 I 9. CAP ENDERROCAT, S/N. 07620 LLUCMAJOR, Mallorca LLUCMAJOR Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=La%20Fortaleza%20BATERIAS%208%20I%209.%20CAP%20ENDERROCAT%2C%20S%2FN.%2007620%20LLUCMAJOR%2C%20Mallorca%20LLUCMAJOR%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "BATERIAS 8 I 9. CAP ENDERROCAT",
-      "numero": null,
-      "codigo_postal": "07620",
-      "localidad": "Llucmajor",
-      "coordenadas": {
-        "latitude": 39.48055509401429,
-        "longitude": 2.7394095537138856
-      },
-      "tipo": "Hotel rural",
-      "estado_caib": "Alta",
-      "web": "https://caprocat.com/gastronomia-cap-rocat/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "La Fortaleza",
-        "Sea Club"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "AG/306",
       "carpeta": "AG%2F306",
       "nombre_caib": "SON JULIA COUNTRY HOUSE & SPA",
@@ -292621,36 +292032,6 @@
       "pdf_carta": null,
       "nombres_comerciales": [
         "Terra Café"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "AG/85",
-      "carpeta": "AG%2F85",
-      "nombre_caib": "ES MAYOLET",
-      "direccion_caib": "Polígon 28 Parcel·la 966. 07500 MANACOR, Mallorca",
-      "municipio_caib": "MANACOR",
-      "consulta": "Sa Vinya d’es Mayolet Polígon 28 Parcel·la 966. 07500 MANACOR, Mallorca MANACOR Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Sa%20Vinya%20d%E2%80%99es%20Mayolet%20Pol%C3%ADgon%2028%20Parcel%C2%B7la%20966.%2007500%20MANACOR%2C%20Mallorca%20MANACOR%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Polígon 28 Parcel·la 966",
-      "numero": null,
-      "codigo_postal": "07500",
-      "localidad": "Manacor",
-      "coordenadas": null,
-      "tipo": "Agroturisme",
-      "estado_caib": "Alta",
-      "web": "https://esmayolet.com/restaurantes-en-manacor/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Sa Vinya d’es Mayolet"
       ]
     },
     {
@@ -292850,42 +292231,6 @@
     },
     {
       "version": 2,
-      "id_caib": "H/2235",
-      "carpeta": "H%2F2235",
-      "nombre_caib": "ABELAY",
-      "direccion_caib": "PABLO IGLESIAS, 49. 07004 PALMA, Mallorca",
-      "municipio_caib": "PALMA",
-      "consulta": "Restaurante Abelay PABLO IGLESIAS, 49. 07004 PALMA, Mallorca PALMA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Abelay%20PABLO%20IGLESIAS%2C%2049.%2007004%20PALMA%2C%20Mallorca%20PALMA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "PABLO IGLESIAS",
-      "numero": "49",
-      "codigo_postal": "07004",
-      "localidad": "Palma",
-      "coordenadas": {
-        "latitude": 39.582787208366554,
-        "longitude": 2.6549416987355916
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.hotelabelay.es/es/restaurante.html",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Restaurante Abelay"
-      ],
-      "registros_restauracion": [
-        "R/4405"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "H/703",
       "carpeta": "H%2F703",
       "nombre_caib": "ALMUDAINA",
@@ -293022,178 +292367,6 @@
     },
     {
       "version": 2,
-      "id_caib": "H/2892",
-      "carpeta": "H%2F2892",
-      "nombre_caib": "CAN CERA",
-      "direccion_caib": "CONVENT DE SANT FRANCESC, 8. 07001 PALMA, Mallorca",
-      "municipio_caib": "PALMA",
-      "consulta": "La Vermutería CONVENT DE SANT FRANCESC, 8. 07001 PALMA, Mallorca PALMA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=La%20Vermuter%C3%ADa%20CONVENT%20DE%20SANT%20FRANCESC%2C%208.%2007001%20PALMA%2C%20Mallorca%20PALMA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "CONVENT DE SANT FRANCESC",
-      "numero": "8",
-      "codigo_postal": "07001",
-      "localidad": "Palma",
-      "coordenadas": {
-        "latitude": 39.568743410671935,
-        "longitude": 2.6515180282825788
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.cancerahotel.com/es/restaurante-2/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "La Vermutería"
-      ],
-      "registros_restauracion": [
-        "R/6803"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/2914",
-      "carpeta": "H%2F2914",
-      "nombre_caib": "CORT",
-      "direccion_caib": "CORT, 11. 07001 PALMA, Mallorca",
-      "municipio_caib": "PALMA",
-      "consulta": "Maria 5 Urban CORT, 11. 07001 PALMA, Mallorca PALMA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Maria%205%20Urban%20CORT%2C%2011.%2007001%20PALMA%2C%20Mallorca%20PALMA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "CORT",
-      "numero": "11",
-      "codigo_postal": "07001",
-      "localidad": "Palma",
-      "coordenadas": {
-        "latitude": 39.569771502858764,
-        "longitude": 2.649785052913628
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.hotelcort.es/en/restaurant",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Maria 5 Urban"
-      ],
-      "registros_restauracion": [
-        "R/6438"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/2839",
-      "carpeta": "H%2F2839",
-      "nombre_caib": "ES CONVENT DE LA MISSIO",
-      "direccion_caib": "Carrer MISSIÓ, 7. PALMA, Mallorca",
-      "municipio_caib": "PALMA",
-      "consulta": "Marc Fosh Carrer MISSIÓ, 7. PALMA, Mallorca PALMA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Marc%20Fosh%20Carrer%20MISSI%C3%93%2C%207.%20PALMA%2C%20Mallorca%20PALMA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer MISSIÓ",
-      "numero": "7",
-      "codigo_postal": null,
-      "localidad": "Palma",
-      "coordenadas": {
-        "latitude": 39.57341234551391,
-        "longitude": 2.6513899353232278
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.conventdelamissio.com/en/hotel/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Marc Fosh"
-      ],
-      "registros_restauracion": [
-        "R/4825"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/2968",
-      "carpeta": "H%2F2968",
-      "nombre_caib": "ES PRINCEP HOTEL",
-      "direccion_caib": "Carrer BALA ROJA, 1-5. 07001 PALMA, Mallorca",
-      "municipio_caib": "PALMA",
-      "consulta": "Zaranda Carrer BALA ROJA, 1-5. 07001 PALMA, Mallorca PALMA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Zaranda%20Carrer%20BALA%20ROJA%2C%201-5.%2007001%20PALMA%2C%20Mallorca%20PALMA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer BALA ROJA",
-      "numero": "1-5",
-      "codigo_postal": "07001",
-      "localidad": "Palma",
-      "coordenadas": null,
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.esprincep.com/es/restaurantes",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Zaranda",
-        "Es Princep Rooftop"
-      ],
-      "registros_restauracion": [
-        "R/6929"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/532",
-      "carpeta": "H%2F532",
-      "nombre_caib": "FELIZ",
-      "direccion_caib": "Avinguda JOAN MIRO, 74. 07015 PALMA, Mallorca",
-      "municipio_caib": "PALMA",
-      "consulta": "FELIZ Avinguda JOAN MIRO, 74. 07015 PALMA, Mallorca PALMA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=FELIZ%20Avinguda%20JOAN%20MIRO%2C%2074.%2007015%20PALMA%2C%20Mallorca%20PALMA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Avinguda JOAN MIRO",
-      "numero": "74",
-      "codigo_postal": "07015",
-      "localidad": "Palma",
-      "coordenadas": {
-        "latitude": 39.560883217060514,
-        "longitude": 2.6246755120522214
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.hotelfeliz.com/restaurant",
-      "estado_carta": null,
-      "pdf_carta": null
-    },
-    {
-      "version": 2,
       "id_caib": "HA/2679",
       "carpeta": "HA%2F2679",
       "nombre_caib": "FONTANELLAS PLAYA",
@@ -293284,40 +292457,6 @@
       "web": "https://www.helioshotels.com/hotel-helios-mallorca/",
       "estado_carta": null,
       "pdf_carta": null
-    },
-    {
-      "version": 2,
-      "id_caib": "H/2970",
-      "carpeta": "H%2F2970",
-      "nombre_caib": "HOTEL CAPPUCCINO",
-      "direccion_caib": "Plaça DE CORT, CANTONADA C/ COLOM I PLAÇA PESCATERIA, S/N. 07001 PALMA, Mallorca",
-      "municipio_caib": "PALMA",
-      "consulta": "Cappuccino Grand Café Plaça DE CORT, CANTONADA C/ COLOM I PLAÇA PESCATERIA, S/N. 07001 PALMA, Mallorca PALMA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Cappuccino%20Grand%20Caf%C3%A9%20Pla%C3%A7a%20DE%20CORT%2C%20CANTONADA%20C%2F%20COLOM%20I%20PLA%C3%87A%20PESCATERIA%2C%20S%2FN.%2007001%20PALMA%2C%20Mallorca%20PALMA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Plaça DE CORT",
-      "numero": null,
-      "codigo_postal": "07001",
-      "localidad": "Palma",
-      "coordenadas": null,
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.hotelcappuccino.com/es/dining",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Cappuccino Grand Café",
-        "Tahini Sushi Bar"
-      ],
-      "registros_restauracion": [
-        "R/6953"
-      ]
     },
     {
       "version": 2,
@@ -293422,42 +292561,6 @@
     },
     {
       "version": 2,
-      "id_caib": "H/2917",
-      "carpeta": "H%2F2917",
-      "nombre_caib": "LUXURY BOUTIQUE HOTEL CAN ALOMAR",
-      "direccion_caib": "Carrer SANT FELIU, 1. 07012 PALMA, Mallorca",
-      "municipio_caib": "PALMA",
-      "consulta": "De Tokio a Lima Palma Carrer SANT FELIU, 1. 07012 PALMA, Mallorca PALMA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=De%20Tokio%20a%20Lima%20Palma%20Carrer%20SANT%20FELIU%2C%201.%2007012%20PALMA%2C%20Mallorca%20PALMA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer SANT FELIU",
-      "numero": "1",
-      "codigo_postal": "07012",
-      "localidad": "Palma",
-      "coordenadas": {
-        "latitude": 39.56998563826384,
-        "longitude": 2.6461554133953418
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.canalomarhotel.com/es/de-tokio-a-lima/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "De Tokio a Lima Palma"
-      ],
-      "registros_restauracion": [
-        "R/6860"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "H/2938",
       "carpeta": "H%2F2938",
       "nombre_caib": "MELIA PALMA BAY",
@@ -293487,72 +292590,6 @@
       ],
       "registros_restauracion": [
         "R/7417"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/3007",
-      "carpeta": "H%2F3007",
-      "nombre_caib": "NOU BALEARES",
-      "direccion_caib": "Plaça FRANCESC GARCIA I ORELL, 8. 07006 PALMA, Mallorca",
-      "municipio_caib": "PALMA",
-      "consulta": "Boira Plaça FRANCESC GARCIA I ORELL, 8. 07006 PALMA, Mallorca PALMA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Boira%20Pla%C3%A7a%20FRANCESC%20GARCIA%20I%20ORELL%2C%208.%2007006%20PALMA%2C%20Mallorca%20PALMA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Plaça FRANCESC GARCIA I ORELL",
-      "numero": "8",
-      "codigo_postal": "07006",
-      "localidad": "Palma",
-      "coordenadas": {
-        "latitude": 39.57308255305824,
-        "longitude": 2.6604259549379616
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.noubaleares.com/en/gastronomy/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Boira"
-      ],
-      "registros_restauracion": [
-        "R/7120"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "TI/204",
-      "carpeta": "TI%2F204",
-      "nombre_caib": "OCHO SUITES",
-      "direccion_caib": "Carrer Mar, 24. 07012 PALMA, Mallorca",
-      "municipio_caib": "PALMA",
-      "consulta": "Le Bistro by Ocho Suites Carrer Mar, 24. 07012 PALMA, Mallorca PALMA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Le%20Bistro%20by%20Ocho%20Suites%20Carrer%20Mar%2C%2024.%2007012%20PALMA%2C%20Mallorca%20PALMA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer Mar",
-      "numero": "24",
-      "codigo_postal": "07012",
-      "localidad": "Palma",
-      "coordenadas": null,
-      "tipo": "Turisme d´interior",
-      "estado_caib": "Alta",
-      "web": "https://www.ocho-suites.com/restaurant",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Le Bistro by Ocho Suites"
       ]
     },
     {
@@ -293653,36 +292690,6 @@
     },
     {
       "version": 2,
-      "id_caib": "H/3028",
-      "carpeta": "H%2F3028",
-      "nombre_caib": "Puro Grand Hotel",
-      "direccion_caib": "Carrer FORN DE LA GLORIA, 5. 07012 PALMA, Mallorca",
-      "municipio_caib": "PALMA",
-      "consulta": "Beatnik Tapas & Cocktails Carrer FORN DE LA GLORIA, 5. 07012 PALMA, Mallorca PALMA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Beatnik%20Tapas%20%26%20Cocktails%20Carrer%20FORN%20DE%20LA%20GLORIA%2C%205.%2007012%20PALMA%2C%20Mallorca%20PALMA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer FORN DE LA GLORIA",
-      "numero": "5",
-      "codigo_postal": "07012",
-      "localidad": "Palma",
-      "coordenadas": null,
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://purogroup.com/purohotels/es/puro-grand-hotel/restaurantes",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Beatnik Tapas & Cocktails"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "H/2470",
       "carpeta": "H%2F2470",
       "nombre_caib": "RIU FESTIVAL",
@@ -293777,72 +292784,6 @@
     },
     {
       "version": 2,
-      "id_caib": "H/2921",
-      "carpeta": "H%2F2921",
-      "nombre_caib": "SANT FRANCESC HOTEL SINGULAR",
-      "direccion_caib": "SANT FRANCESC, 5. 07001 PALMA, Mallorca",
-      "municipio_caib": "PALMA",
-      "consulta": "Quadrat Restaurant & Garden SANT FRANCESC, 5. 07001 PALMA, Mallorca PALMA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Quadrat%20Restaurant%20%26%20Garden%20SANT%20FRANCESC%2C%205.%2007001%20PALMA%2C%20Mallorca%20PALMA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "SANT FRANCESC",
-      "numero": "5",
-      "codigo_postal": "07001",
-      "localidad": "Palma",
-      "coordenadas": null,
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.hotelsantfrancesc.com/es/gastronomia/restaurante-quadrat/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Quadrat Restaurant & Garden"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/837",
-      "carpeta": "H%2F837",
-      "nombre_caib": "SARATOGA",
-      "direccion_caib": "Passeig MALLORCA, 6. 07012 PALMA, Mallorca",
-      "municipio_caib": "PALMA",
-      "consulta": "Gastrobar Saratoga Passeig MALLORCA, 6. 07012 PALMA, Mallorca PALMA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Gastrobar%20Saratoga%20Passeig%20MALLORCA%2C%206.%2007012%20PALMA%2C%20Mallorca%20PALMA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Passeig MALLORCA",
-      "numero": "6",
-      "codigo_postal": "07012",
-      "localidad": "Palma",
-      "coordenadas": {
-        "latitude": 39.57180438912973,
-        "longitude": 2.6422863690978584
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.hotelsaratoga.com/en/restaurantes-y-bares-palma-centro",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Gastrobar Saratoga"
-      ],
-      "registros_restauracion": [
-        "R/6569"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "H/129",
       "carpeta": "H%2F129",
       "nombre_caib": "ZURBARAN",
@@ -293902,73 +292843,6 @@
       "pdf_carta": null,
       "nombres_comerciales": [
         "Restaurante Bahía"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/381",
-      "carpeta": "H%2F381",
-      "nombre_caib": "CALA SANT VICENÇ",
-      "direccion_caib": "Carrer MARESSERS, 2. 07469 Cala Sant Vicenç, POLLENÇA, Mallorca",
-      "municipio_caib": "POLLENÇA",
-      "consulta": "Cavall Bernat Carrer MARESSERS, 2. 07469 Cala Sant Vicenç, POLLENÇA, Mallorca POLLENÇA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Cavall%20Bernat%20Carrer%20MARESSERS%2C%202.%2007469%20Cala%20Sant%20Vicen%C3%A7%2C%20POLLEN%C3%87A%2C%20Mallorca%20POLLEN%C3%87A%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer MARESSERS",
-      "numero": "2",
-      "codigo_postal": "07469",
-      "localidad": "Cala Sant Vicenç",
-      "coordenadas": {
-        "latitude": 39.9179731494665,
-        "longitude": 3.052740201619921
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.hotelcala.com/es/restaurante/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Cavall Bernat",
-        "Lavanda"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/3036",
-      "carpeta": "H%2F3036",
-      "nombre_caib": "Calvario Plaza Hotel",
-      "direccion_caib": "Placeta MARTORELL, 7-8. 07460 POLLENÇA, Mallorca",
-      "municipio_caib": "POLLENÇA",
-      "consulta": "La Scalinata Placeta MARTORELL, 7-8. 07460 POLLENÇA, Mallorca POLLENÇA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=La%20Scalinata%20Placeta%20MARTORELL%2C%207-8.%2007460%20POLLEN%C3%87A%2C%20Mallorca%20POLLEN%C3%87A%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Placeta MARTORELL",
-      "numero": "7-8",
-      "codigo_postal": "07460",
-      "localidad": "Pollença",
-      "coordenadas": {
-        "latitude": 39.877561955030814,
-        "longitude": 3.0150117012454762
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.calvarioplazahotel.com/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "La Scalinata"
       ]
     },
     {
@@ -294103,42 +292977,6 @@
     },
     {
       "version": 2,
-      "id_caib": "H/386",
-      "carpeta": "H%2F386",
-      "nombre_caib": "NIU",
-      "direccion_caib": "CALA BARQUES, 5. 07469 Cala Sant Vicenç, POLLENÇA, Mallorca",
-      "municipio_caib": "POLLENÇA",
-      "consulta": "Restaurante Niu CALA BARQUES, 5. 07469 Cala Sant Vicenç, POLLENÇA, Mallorca POLLENÇA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Niu%20CALA%20BARQUES%2C%205.%2007469%20Cala%20Sant%20Vicen%C3%A7%2C%20POLLEN%C3%87A%2C%20Mallorca%20POLLEN%C3%87A%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "CALA BARQUES",
-      "numero": "5",
-      "codigo_postal": "07469",
-      "localidad": "Cala Sant Vicenç",
-      "coordenadas": {
-        "latitude": 39.92102124021521,
-        "longitude": 3.0550654558269965
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.hoposa.es/es/hoteles/niu",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Restaurante Niu"
-      ],
-      "registros_restauracion": [
-        "R/4294"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "H/383",
       "carpeta": "H%2F383",
       "nombre_caib": "POLLENTIA",
@@ -294209,39 +293047,6 @@
     },
     {
       "version": 2,
-      "id_caib": "TI/15",
-      "carpeta": "TI%2F15",
-      "nombre_caib": "SON SANT JORDI",
-      "direccion_caib": "Carrer SANT JORDI, 29. 07460 POLLENÇA, Mallorca",
-      "municipio_caib": "POLLENÇA",
-      "consulta": "La Placeta Carrer SANT JORDI, 29. 07460 POLLENÇA, Mallorca POLLENÇA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=La%20Placeta%20Carrer%20SANT%20JORDI%2C%2029.%2007460%20POLLEN%C3%87A%2C%20Mallorca%20POLLEN%C3%87A%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer SANT JORDI",
-      "numero": "29",
-      "codigo_postal": "07460",
-      "localidad": "Pollença",
-      "coordenadas": {
-        "latitude": 39.879354821754134,
-        "longitude": 3.0178264160960495
-      },
-      "tipo": "Turisme d´interior",
-      "estado_caib": "Alta",
-      "web": "https://www.sonsantjordi.com/servicios/gastronomia",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "La Placeta"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "H/805",
       "carpeta": "H%2F805",
       "nombre_caib": "UYAL",
@@ -294269,43 +293074,6 @@
       "web": "https://www.hoposa.es/es/hoteles/uyal",
       "estado_carta": null,
       "pdf_carta": null
-    },
-    {
-      "version": 2,
-      "id_caib": "HR/11",
-      "carpeta": "HR%2F11",
-      "nombre_caib": "SON NET",
-      "direccion_caib": "Polígon 2 PARCELA 792, CALLE CASTILLO DE SON NET S/N. 07194 PUIGPUNYENT, Mallorca",
-      "municipio_caib": "PUIGPUNYENT",
-      "consulta": "Mar&Duix Polígon 2 PARCELA 792, CALLE CASTILLO DE SON NET S/N. 07194 PUIGPUNYENT, Mallorca PUIGPUNYENT Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Mar%26Duix%20Pol%C3%ADgon%202%20PARCELA%20792%2C%20CALLE%20CASTILLO%20DE%20SON%20NET%20S%2FN.%2007194%20PUIGPUNYENT%2C%20Mallorca%20PUIGPUNYENT%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Polígon 2 PARCELA 792, CALLE CASTILLO DE SON NET S/N",
-      "numero": null,
-      "codigo_postal": "07194",
-      "localidad": "Puigpunyent",
-      "coordenadas": {
-        "latitude": 39.623923801661896,
-        "longitude": 2.5241170529835113
-      },
-      "tipo": "Hotel rural",
-      "estado_caib": "Alta",
-      "web": "https://sonnet.es/es/gastronomia/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Mar&Duix",
-        "Gazebo"
-      ],
-      "registros_restauracion": [
-        "R/4665"
-      ]
     },
     {
       "version": 2,
@@ -294338,39 +293106,6 @@
       ],
       "registros_restauracion": [
         "R/7466"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "AG/369",
-      "carpeta": "AG%2F369",
-      "nombre_caib": "THE LODGE",
-      "direccion_caib": "Polígon 2 Parcel·la 91. 07420 Pobla (La), SA POBLA, Mallorca",
-      "municipio_caib": "SA POBLA",
-      "consulta": "Singular Polígon 2 Parcel·la 91. 07420 Pobla (La), SA POBLA, Mallorca SA POBLA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Singular%20Pol%C3%ADgon%202%20Parcel%C2%B7la%2091.%2007420%20Pobla%20(La)%2C%20SA%20POBLA%2C%20Mallorca%20SA%20POBLA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Polígon 2 Parcel·la 91",
-      "numero": null,
-      "codigo_postal": "07420",
-      "localidad": "Pobla (La)",
-      "coordenadas": null,
-      "tipo": "Agroturisme",
-      "estado_caib": "Alta",
-      "web": "https://www.thelodgemallorca.com/downloads/tlm_bodas_2026_es.pdf",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Singular"
-      ],
-      "registros_restauracion": [
-        "R/7334"
       ]
     },
     {
@@ -294605,42 +293340,6 @@
     },
     {
       "version": 2,
-      "id_caib": "H/2461",
-      "carpeta": "H%2F2461",
-      "nombre_caib": "Hostal Cala Llombards",
-      "direccion_caib": "Avinguda CALA LLOMBARDS, 51. 07690 SANTANYÍ, Mallorca",
-      "municipio_caib": "SANTANYÍ",
-      "consulta": "Restaurante Hostal Cala Llombards Avinguda CALA LLOMBARDS, 51. 07690 SANTANYÍ, Mallorca SANTANYÍ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Hostal%20Cala%20Llombards%20Avinguda%20CALA%20LLOMBARDS%2C%2051.%2007690%20SANTANY%C3%8D%2C%20Mallorca%20SANTANY%C3%8D%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Avinguda CALA LLOMBARDS",
-      "numero": "51",
-      "codigo_postal": "07690",
-      "localidad": "Santanyí",
-      "coordenadas": {
-        "latitude": 39.32132997498223,
-        "longitude": 3.1297937334863852
-      },
-      "tipo": "Hostal",
-      "estado_caib": "Alta",
-      "web": "https://hotelcalallombards.com/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Restaurante Hostal Cala Llombards"
-      ],
-      "registros_restauracion": [
-        "R/638"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "HA/2708",
       "carpeta": "HA%2F2708",
       "nombre_caib": "IBEROSTAR CLUB CALA BARCA",
@@ -294673,78 +293372,6 @@
         "Agave",
         "Es Molí",
         "Beach House"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "HA/2824",
-      "carpeta": "HA%2F2824",
-      "nombre_caib": "MELIA CALA D´OR",
-      "direccion_caib": "Carrer PORTINATX, 16-18. 07660 Cala D´Or, SANTANYÍ, Mallorca",
-      "municipio_caib": "SANTANYÍ",
-      "consulta": "Es Llaüt Carrer PORTINATX, 16-18. 07660 Cala D´Or, SANTANYÍ, Mallorca SANTANYÍ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Es%20Lla%C3%BCt%20Carrer%20PORTINATX%2C%2016-18.%2007660%20Cala%20D%C2%B4Or%2C%20SANTANY%C3%8D%2C%20Mallorca%20SANTANY%C3%8D%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer PORTINATX",
-      "numero": "16-18",
-      "codigo_postal": "07660",
-      "localidad": "Cala D´Or",
-      "coordenadas": {
-        "latitude": 39.37808743200939,
-        "longitude": 3.231719292953114
-      },
-      "tipo": "Hotel apartament",
-      "estado_caib": "Alta",
-      "web": "https://www.melia.com/es/hoteles/espana/mallorca/melia-cala-dor-boutique-hotel",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Es Llaüt"
-      ],
-      "registros_restauracion": [
-        "R/7001"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "AT/1048",
-      "carpeta": "AT%2F1048",
-      "nombre_caib": "PARQUE MAR",
-      "direccion_caib": "PARC DE LA MAR, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca",
-      "municipio_caib": "SANTANYÍ",
-      "consulta": "Sømar PARC DE LA MAR, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca SANTANYÍ Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=S%C3%B8mar%20PARC%20DE%20LA%20MAR%2C%20S%2FN.%2007660%20Cala%20D%C2%B4Or%2C%20SANTANY%C3%8D%2C%20Mallorca%20SANTANY%C3%8D%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "PARC DE LA MAR",
-      "numero": null,
-      "codigo_postal": "07660",
-      "localidad": "Cala D´Or",
-      "coordenadas": {
-        "latitude": 39.36244870707152,
-        "longitude": 3.229977371452841
-      },
-      "tipo": "Apartaments turístics",
-      "estado_caib": "Alta",
-      "web": "https://www.parquemar.com/restaurant-bar",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Sømar"
-      ],
-      "registros_restauracion": [
-        "R/1051"
       ]
     },
     {
@@ -294812,42 +293439,6 @@
     },
     {
       "version": 2,
-      "id_caib": "AG/125",
-      "carpeta": "AG%2F125",
-      "nombre_caib": "CAN BENEÏT",
-      "direccion_caib": "Polígon 13 PARCEL·LA 70. 07313 Caimari, SELVA, Mallorca",
-      "municipio_caib": "SELVA",
-      "consulta": "Mirabona Polígon 13 PARCEL·LA 70. 07313 Caimari, SELVA, Mallorca SELVA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Mirabona%20Pol%C3%ADgon%2013%20PARCEL%C2%B7LA%2070.%2007313%20Caimari%2C%20SELVA%2C%20Mallorca%20SELVA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Polígon 13 PARCEL·LA 70",
-      "numero": null,
-      "codigo_postal": "07313",
-      "localidad": "Caimari",
-      "coordenadas": {
-        "latitude": 39.77242822832715,
-        "longitude": 2.9045628867340993
-      },
-      "tipo": "Agroturisme",
-      "estado_caib": "Alta",
-      "web": "https://canbeneit.com/gastronomia/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Mirabona"
-      ],
-      "registros_restauracion": [
-        "R/7498"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "H/1195",
       "carpeta": "H%2F1195",
       "nombre_caib": "Boutique Hotel Colonial",
@@ -294884,43 +293475,6 @@
     },
     {
       "version": 2,
-      "id_caib": "H/1463",
-      "carpeta": "H%2F1463",
-      "nombre_caib": "Boutique Hotel El Coto",
-      "direccion_caib": "Carrer PRIMAVERA, 8. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca",
-      "municipio_caib": "SES SALINES",
-      "consulta": "Bistró Mar de Sal Carrer PRIMAVERA, 8. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca SES SALINES Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Bistr%C3%B3%20Mar%20de%20Sal%20Carrer%20PRIMAVERA%2C%208.%2007638%20Col%C3%B2nia%20De%20Sant%20Jordi%2C%20SES%20SALINES%2C%20Mallorca%20SES%20SALINES%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer PRIMAVERA",
-      "numero": "8",
-      "codigo_postal": "07638",
-      "localidad": "Colònia De Sant Jordi",
-      "coordenadas": {
-        "latitude": 39.32383602155436,
-        "longitude": 2.987820848680955
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://hotelcoto.es/restaurantes",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Bistró Mar de Sal",
-        "Restaurante Pergola"
-      ],
-      "registros_restauracion": [
-        "R/7126"
-      ]
-    },
-    {
-      "version": 2,
       "id_caib": "H/1774",
       "carpeta": "H%2F1774",
       "nombre_caib": "Iberostar Selection Es Trenc",
@@ -294950,108 +293504,6 @@
       "pdf_carta": null,
       "nombres_comerciales": [
         "Salivent"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/2250",
-      "carpeta": "H%2F2250",
-      "nombre_caib": "VILLA CHIQUITA",
-      "direccion_caib": "Carrer ESMERALDA, 14. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca",
-      "municipio_caib": "SES SALINES",
-      "consulta": "Fonoll Marí Carrer ESMERALDA, 14. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca SES SALINES Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Fonoll%20Mar%C3%AD%20Carrer%20ESMERALDA%2C%2014.%2007638%20Col%C3%B2nia%20De%20Sant%20Jordi%2C%20SES%20SALINES%2C%20Mallorca%20SES%20SALINES%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carrer ESMERALDA",
-      "numero": "14",
-      "codigo_postal": "07638",
-      "localidad": "Colònia De Sant Jordi",
-      "coordenadas": {
-        "latitude": 39.323863837167224,
-        "longitude": 2.985597636379633
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.hotelvillachiquita.com/en/",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Fonoll Marí"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "H/2878",
-      "carpeta": "H%2F2878",
-      "nombre_caib": "CAN JOAN CAPO",
-      "direccion_caib": "DEGÀ JOAN ROTGER, 4. 07510 SINEU, Mallorca",
-      "municipio_caib": "SINEU",
-      "consulta": "Restaurante Can Joan Capó DEGÀ JOAN ROTGER, 4. 07510 SINEU, Mallorca SINEU Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Can%20Joan%20Cap%C3%B3%20DEG%C3%80%20JOAN%20ROTGER%2C%204.%2007510%20SINEU%2C%20Mallorca%20SINEU%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "DEGÀ JOAN ROTGER",
-      "numero": "4",
-      "codigo_postal": "07510",
-      "localidad": "Sineu",
-      "coordenadas": {
-        "latitude": 39.642328220180794,
-        "longitude": 3.0123316341033766
-      },
-      "tipo": "Hotel",
-      "estado_caib": "Alta",
-      "web": "https://www.canjoancapo.com/es/gastronomia",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Restaurante Can Joan Capó"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "AG/217",
-      "carpeta": "AG%2F217",
-      "nombre_caib": "AGROTURISMO CORAZÓN",
-      "direccion_caib": "Carretera SOLLER - DEIA, POLÍGON 1, PARCEL·LES 415, 417 I 424, S/N. 07100 SÓLLER, Mallorca",
-      "municipio_caib": "SÓLLER",
-      "consulta": "Restaurante Corazón Carretera SOLLER - DEIA, POLÍGON 1, PARCEL·LES 415, 417 I 424, S/N. 07100 SÓLLER, Mallorca SÓLLER Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Coraz%C3%B3n%20Carretera%20SOLLER%20-%20DEIA%2C%20POL%C3%8DGON%201%2C%20PARCEL%C2%B7LES%20415%2C%20417%20I%20424%2C%20S%2FN.%2007100%20S%C3%93LLER%2C%20Mallorca%20S%C3%93LLER%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carretera SOLLER - DEIA",
-      "numero": null,
-      "codigo_postal": "07100",
-      "localidad": "Sóller",
-      "coordenadas": {
-        "latitude": 39.77337696409077,
-        "longitude": 2.6768189976389793
-      },
-      "tipo": "Agroturisme",
-      "estado_caib": "Alta",
-      "web": "https://hotelcorazon.com/about",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "Restaurante Corazón"
-      ],
-      "registros_restauracion": [
-        "R/6868"
       ]
     },
     {
@@ -295151,42 +293603,6 @@
       ],
       "registros_restauracion": [
         "R/7193"
-      ]
-    },
-    {
-      "version": 2,
-      "id_caib": "AG/75",
-      "carpeta": "AG%2F75",
-      "nombre_caib": "PULA GOLF RESORT",
-      "direccion_caib": "Carretera SON SERVERA-CAPDEPERA,KM.3, S/N. 07550 SON SERVERA, Mallorca",
-      "municipio_caib": "SON SERVERA",
-      "consulta": "S’Era de Pula Carretera SON SERVERA-CAPDEPERA,KM.3, S/N. 07550 SON SERVERA, Mallorca SON SERVERA Mallorca España",
-      "url_busqueda_google_maps": "https://www.google.com/maps/search/?api=1&query=S%E2%80%99Era%20de%20Pula%20Carretera%20SON%20SERVERA-CAPDEPERA%2CKM.3%2C%20S%2FN.%2007550%20SON%20SERVERA%2C%20Mallorca%20SON%20SERVERA%20Mallorca%20Espa%C3%B1a",
-      "proveedor": "serpapi",
-      "place_id": null,
-      "data_id": null,
-      "url_ficha_google_maps": null,
-      "estado": "pendiente",
-      "candidatos": [],
-      "actualizado_el": null,
-      "calle": "Carretera SON SERVERA-CAPDEPERA,KM.3, S/N",
-      "numero": null,
-      "codigo_postal": "07550",
-      "localidad": "Son Servera",
-      "coordenadas": {
-        "latitude": 39.645483189393,
-        "longitude": 3.376929117182416
-      },
-      "tipo": "Agroturisme",
-      "estado_caib": "Alta",
-      "web": "https://www.pulagolf.com/preguntas-frecuentes.html",
-      "estado_carta": null,
-      "pdf_carta": null,
-      "nombres_comerciales": [
-        "S’Era de Pula"
-      ],
-      "registros_restauracion": [
-        "R/452"
       ]
     },
     {

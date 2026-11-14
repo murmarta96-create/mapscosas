@@ -385,22 +385,23 @@ def main():
     args = parser.parse_args()
     result = generate(args.consultas)
     summary = result["metadatos"]["resumen"]
+    review = [row for row in result["establecimientos_con_evidencia"]
+              if row["buffet_detectado"] is True or True in row["buffet_servicios_documentados"].values()]
     confirmed = {
         "metadatos": {
             "fecha_revision": result["metadatos"]["fecha_revision"],
             "fuente_registro": CSV_URL,
-            "total": summary["con_evidencia"],
-            "restaurante_detectado": summary["restaurante_detectado"],
+            "total": len(review),
+            "restaurante_detectado": sum(row["restaurante_detectado"] is True for row in review),
             "buffet_detectado": summary["buffet_detectado"],
             "buffet_servicios_documentados": summary["buffet_servicios_documentados"],
         },
         "establecimientos": [
             {key: value for key, value in row.items() if key not in {
                 "posibles_solapamientos_restauracion", "alojamientos_homonimos", "consulta_automatica",
-            }} for row in result["establecimientos_con_evidencia"]
+            }} for row in review
         ],
     }
-    review = result["establecimientos_con_evidencia"]
     if any(row["estado_verificacion"] != "revisado_fuente" or
            not any(source["estado_consulta"] == "leida" for source in row["fuentes"]) for row in review):
         raise ValueError("Toda ficha comercial debe tener una revisión directa con fuentes.")

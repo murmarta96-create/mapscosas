@@ -56,7 +56,7 @@ async function loadRecords(input, refresh) {
 async function lodgingRecords(records, required) {
   const file = path.join(root, 'data', 'alojamientos-mallorca', 'alojamientos-confirmados.json');
   const confirmed = await readJSON(file);
-  if (!confirmed?.establecimientos?.length) {
+  if (!confirmed?.establecimientos) {
     if (required) throw new Error('Falta la lista de alojamientos confirmados.');
     return null;
   }
@@ -66,8 +66,8 @@ async function lodgingRecords(records, required) {
   const byHotel = new Map();
   const features = [];
   for (const hotel of confirmed.establecimientos) {
-    if (hotel.estado_verificacion !== 'revisado_fuente' ||
-        ![hotel.restaurante_detectado, hotel.buffet_detectado].includes(true)) continue;
+    const services = [hotel.buffet_detectado, ...Object.values(hotel.buffet_servicios_documentados ?? {})];
+    if (hotel.estado_verificacion !== 'revisado_fuente' || !services.includes(true)) continue;
     if (available.has(hotel.registro) || hotels.has(hotel.registro)) {
       throw new Error(`Registro duplicado en el catálogo: ${hotel.registro}`);
     }

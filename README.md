@@ -1,6 +1,6 @@
 # Catálogo y cartas de Mallorca
 
-El catálogo reúne restauración y ocio con los alojamientos que tienen restaurante o bufé propio confirmado. Usa las Signaturas del GOIB como identificadores, por ejemplo `R/6294`. [Registro de restauración y entretenimiento](https://intranet.caib.es/opendatacataleg/es/dataset/empreses-restauracio-entreteniment-mallorca) · [Registro de alojamientos](https://intranet.caib.es/opendatacataleg/es/dataset/allotjaments-turistics-mallorca)
+El catálogo reúne restauración y ocio con los alojamientos que tienen al menos un servicio documentado de desayuno, comida, cena o bufé. Usa las Signaturas del GOIB como identificadores, por ejemplo `R/6294`. [Registro de restauración y entretenimiento](https://intranet.caib.es/opendatacataleg/es/dataset/empreses-restauracio-entreteniment-mallorca) · [Registro de alojamientos](https://intranet.caib.es/opendatacataleg/es/dataset/allotjaments-turistics-mallorca)
 
 ## Ejecutar
 
@@ -61,7 +61,7 @@ Los JSON de planificación, enlaces, cola y resúmenes permiten consultar el ava
 
 ## Alojamientos de Mallorca
 
-`data/alojamientos-mallorca/alojamientos-confirmados.json` es la lista comercial. Cada ficha tiene una fuente revisada que documenta un restaurante o un bufé del alojamiento, con fecha de consulta. Los servicios de bufé sin documentar quedan como `null`.
+`data/alojamientos-mallorca/alojamientos-confirmados.json` es la lista comercial. Cada ficha tiene una fuente revisada que documenta al menos uno de los campos de desayuno, comida, cena o bufé, con fecha de consulta. Los campos restantes quedan como `null` cuando falta documentación.
 
 `data/alojamientos-mallorca/alojamientos.json` conserva el cruce de los 1.874 registros del GOIB con el provisional, las consultas automáticas y las revisiones individuales. Las fichas descartadas conservan su motivo. Las fichas que comparten restauración apuntan a una ficha principal. Las coincidencias confirmadas con la lista anterior reutilizan sus identificadores.
 
