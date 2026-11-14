@@ -11,62 +11,55 @@ export function folderId(id) {
     .replace(/^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/i, s => `%${s.charCodeAt(0).toString(16).toUpperCase()}${s.slice(1)}`);
 }
 
+const houseNumber = String.raw`\d{1,4}(?:[a-z]|\s+bis)?(?:\s*[-–]\s*\d{1,4}[a-z]?)?`;
+const separatedPortal = new RegExp(String.raw`^(${houseNumber})(?=$|[.,\s])`, 'iu');
+const trailingPortal = new RegExp(String.raw`^(.+?)\s+(${houseNumber}|s\s*\/?\s*n)$`, 'iu');
+
+export function addressParts(address) {
+  const postcode = address.match(/\b\d{5}\b/);
+  const line = address.slice(0, postcode?.index).trim().replace(/[.,]+$/, '').trim();
+  const [first, second = ''] = line.split(',', 2).map(part => part.trim());
+  const inline = first.match(trailingPortal);
+  const rural = /\b(?:km|pol[ií]gon[oa]?|parcel(?:·l|l)?a)\b/i.test(first) || /^km\b/i.test(second);
+  const number = second.match(separatedPortal)?.[1] ?? inline?.[2];
+  const street = rural ? line : (inline?.[1] ?? first);
+  const numero = !rural && /^\d/.test(number ?? '') ? number.replace(/\s*[-–]\s*/g, '-') : null;
+  return { calle: street && street !== '-' ? street : null, numero, codigo_postal: postcode?.[0] ?? null };
+}
+
+export function mapsQuery({ nombre, direccion, municipio }) {
+  return [nombre, direccion, municipio, 'Mallorca España'].filter(Boolean).join(' ');
+}
+
 export function recordsFromGeoJSON(data) {
-  if (data.type !== 'FeatureCollection' || !Array.isArray(data.features)) throw new Error('Se esperaba un GeoJSON FeatureCollection del CAIB');
+  if (data?.type !== 'FeatureCollection' || !Array.isArray(data.features) || !data.features.length) {
+    throw new Error('Se esperaba un GeoJSON con establecimientos del CAIB.');
+  }
   const seen = new Set();
   return data.features.map((feature, index) => {
-    const p = feature.properties ?? {};
+    const p = feature?.properties ?? {};
     const id = p.Signatura;
     if (typeof id !== 'string' || !id.trim()) throw new Error(`Fila ${index + 1}: Signatura vacía; no se inventará una ID`);
     if (seen.has(id)) throw new Error(`Signatura duplicada en la fuente: ${id}`);
     seen.add(id);
     const coordinates = feature.geometry?.type === 'Point' ? feature.geometry.coordinates : null;
-    const lat = coordinates?.[1], lng = coordinates?.[0];
+    const longitude = coordinates?.[0];
+    const latitude = coordinates?.[1];
+    const direccion = String(p['Direcció'] ?? '').trim();
+    const location = Number.isFinite(latitude) && Number.isFinite(longitude) &&
+      Math.abs(latitude) <= 90 && Math.abs(longitude) <= 180 ? { latitude, longitude } : null;
     return {
-      id_caib: id, carpeta: folderId(id), nombre: String(p['Denominació comercial'] ?? ''),
-      direccion: String(p['Direcció'] ?? ''), municipio: String(p.Municipi ?? ''),
-      localidad: String(p.Localitat ?? ''), tipo: String(p.Grup ?? ''), estado_caib: String(p.Estat ?? ''),
-      coordenadas: Number.isFinite(lat) && Number.isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180 ? { latitude: lat, longitude: lng } : null,
+      id_caib: id,
+      carpeta: folderId(id),
+      nombre: String(p['Denominació comercial'] ?? '').trim(),
+      direccion,
+      ...addressParts(direccion),
+      municipio: String(p.Municipi ?? '').trim(),
+      localidad: String(p.Localitat ?? '').trim(),
+      tipo: String(p.Grup ?? '').trim(),
+      estado_caib: String(p.Estat ?? '').trim(),
+      coordenadas: location,
       propiedades_caib: p,
     };
   });
-}
-
-const generic = new Set(['bar','restaurante','restaurant','cafeteria','cafe','pizzeria']);
-const streetGeneric = new Set(['carrer','calle','carretera','placa','avenida','avinguda','paseo','passeig','de','del','la','el','sa','es','illes','balears','mallorca','spain','espana','palma']);
-const tokens = text => normalize(text).match(/[a-z0-9]+/g) ?? [];
-const nameTokens = text => tokens(text).filter(t => !generic.has(t));
-const distance = (a,b) => {
-  if (!a || !b || ![a.latitude,a.longitude,b.latitude,b.longitude].every(Number.isFinite)) return null;
-  const rad = x => x*Math.PI/180;
-  const v = Math.sin(rad(b.latitude-a.latitude)/2)**2 + Math.cos(rad(a.latitude))*Math.cos(rad(b.latitude))*Math.sin(rad(b.longitude-a.longitude)/2)**2;
-  return 6371000*2*Math.atan2(Math.sqrt(v),Math.sqrt(Math.max(0,1-v)));
-};
-
-export function rankCandidate(record, candidate) {
-  const a = new Set(nameTokens(record.nombre)), b = new Set(nameTokens(candidate.title));
-  const common = [...a].filter(x => b.has(x)).length;
-  const similarity = common / Math.max(1, new Set([...a,...b]).size);
-  const postcode = text => text.match(/\b07\d{3}\b/)?.[0];
-  const address = String(candidate.address ?? '');
-  const postcodeMatch = !!postcode(record.direccion) && postcode(record.direccion) === postcode(address);
-  const at = tokens(record.direccion), bt = tokens(address);
-  const street = at.some(t => !streetGeneric.has(t) && /^[a-z]{3,}$/.test(t) && !tokens(record.municipio).includes(t) && bt.includes(t));
-  const houseNumber = at.some(t => /^\d{1,4}$/.test(t) && bt.includes(t));
-  const metres = distance(record.coordenadas, candidate.gps_coordinates);
-  const location = metres !== null && metres <= 150 || postcodeMatch && street && houseNumber;
-  const score = similarity * 0.75 + (location ? 0.25 : 0);
-  return { candidate, score, nombre_similitud: similarity, distancia_m: metres, ubicacion_coincide: location, codigo_postal_coincide: postcodeMatch };
-}
-
-export function chooseCandidate(record, candidates) {
-  const unique = [...new Map(candidates.filter(p=>p?.data_id).map(p=>[p.data_id,p])).values()];
-  const ranked = unique.map(c=>rankCandidate(record,c)).sort((a,b)=>b.score-a.score);
-  const best = ranked[0];
-  const accepted = best && best.nombre_similitud >= 0.7 && best.ubicacion_coincide && best.score >= 0.775 && (!ranked[1] || best.score-ranked[1].score >= 0.1);
-  return { elegido: accepted ? best.candidate : null, candidatos: ranked.slice(0,5), motivo: !best ? 'sin_resultados' : accepted ? 'nombre_y_ubicacion' : 'requiere_revision' };
-}
-
-export function findMenuCategory(categories = []) {
-  return categories.find(c => typeof c.id === 'string' && /^(menu|menus|carta|cartas|menu y precios|menu del restaurante)$/.test(normalize(c.title).trim())) ?? null;
 }

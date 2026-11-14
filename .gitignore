@@ -10,3 +10,4 @@ secrets/
 *.tmp
 *.lock
 *.log
+.ocr-modelos/

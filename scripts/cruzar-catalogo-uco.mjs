@@ -1,6 +1,6 @@
-import {readFile,writeFile} from 'node:fs/promises';
 import path from 'node:path';
-const norm=x=>String(x??'').normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase();
+import { normalize as norm } from '../src/caib.mjs';
+import { atomicJSON, readJSON } from '../src/files.mjs';
 // Cada regla relaciona una mención explícita con una familia concreta del catálogo.
 // Son hipótesis comerciales: formato, variedad, elaboración y precio deben validarse.
 const rules=[
@@ -32,25 +32,77 @@ const rules=[
  ['caldo de pescado',/\bfumet de pescado\b|\bcaldo de pescado\b/,/^base caldo de pescado/,'base_cocina','Confirmar elaboración propia y dosificación.'],
  ['pomodoro',/\bsalsa pomodoro\b/,/^salsa pomodoro/,'base_cocina','Validar receta y elaboración propia.']
 ];
-export async function matchCatalog(rows,dir){
- const original=JSON.parse((await readFile(path.join(dir,'catalogo-uco-2026.json'),'utf8')).replace(/^\uFEFF/,''));
- const catalog=original.map(p=>({referencia:p.reference,nombre:p.productName,formato:p.format,precio_catalogo:p.price,moneda:null,unidad_facturacion:null,iva_incluido:null,origen:'precios_uco_2026_definitivo.json'}));
- const opportunities=[];
- for(const r of rows){
-  const recommendations=[];
-  for(const [term,pattern,selector,type,validation] of rules){
-   const evidence=r.productos.filter(p=>pattern.test(norm([p.nombre,...(p.ingredientes_explicitos??[]),p.descripcion??''].join(' '))));
-   if(!evidence.length)continue;
-   const options=catalog.filter(p=>selector.test(norm(p.nombre))&&!/pale|fin existencias/i.test(p.nombre)).slice(0,3);
-   for(const product of options){
-    const refs=evidence.map(p=>({plato_id:p.id,plato:p.nombre,carta_id:p.carta_id,fuente_id:p.fuente_id}));
-    recommendations.push({producto_uco:product,termino_detectado:term,tipo_encaje:type,estado:'candidato_por_validar',evidencias:refs,validaciones_pendientes:[validation,'Confirmar proveedor actual, interés, consumo, disponibilidad y condiciones comerciales UCO.'],no_demuestra_compra_actual:true});
-   }
+const catalogFile = 'catalogo-uco-2026.json';
+const terms = 'Moneda, IVA y unidad de facturación sin especificar en el catálogo.';
+
+export async function analyzeCatalog(rows, dir) {
+  const original = await readJSON(path.join(dir, catalogFile));
+  if (!Array.isArray(original) || !original.length) throw new Error(`No se pudo leer ${catalogFile}.`);
+  const identifiers = new Set();
+  const products = original.map(item => {
+    if (typeof item.reference !== 'string' || !item.reference.trim() || identifiers.has(item.reference) ||
+        typeof item.productName !== 'string' || !item.productName.trim()) {
+      throw new Error(`Referencia UCO duplicada o incompleta: ${item.reference}`);
+    }
+    identifiers.add(item.reference);
+    return {
+      referencia: item.reference, nombre: item.productName, formato: item.format ?? null,
+      precio_catalogo: item.price ?? null, moneda: null, unidad_facturacion: null, iva_incluido: null,
+      origen: 'precios_uco_2026_definitivo.json',
+    };
+  });
+  const opportunities = [];
+  for (const row of rows) {
+    const proposals = [];
+    for (const [term, pattern, selector, type, validation] of rules) {
+      const source = row.productos.filter(dish =>
+        pattern.test(norm([dish.nombre, ...(dish.ingredientes_explicitos ?? []), dish.descripcion ?? ''].join(' '))),
+      );
+      if (!source.length) continue;
+      const options = products.filter(product =>
+        selector.test(norm(product.nombre)) && !/pale|fin existencias/i.test(product.nombre),
+      ).slice(0, 3);
+      const evidence = source.map(dish => ({
+        plato_id: dish.id, plato: dish.nombre, carta_id: dish.carta_id, fuente_id: dish.fuente_id,
+      }));
+      for (const product of options) {
+        proposals.push({
+          producto_uco: product, termino_detectado: term, tipo_encaje: type,
+          estado: 'candidato_por_validar', evidencias: evidence,
+          validaciones_pendientes: [validation, 'Confirmar proveedor, consumo y condiciones comerciales.'],
+          no_demuestra_compra_actual: true,
+        });
+      }
+    }
+    row.prospeccion_uco = {
+      estado: proposals.length ? 'candidatos_detectados' : row.productos.length ? 'sin_coincidencias_en_reglas' : 'pendiente_carta',
+      productos_recomendados: proposals, puntuacion: null,
+      metodo: 'Reglas sobre nombres, descripciones e ingredientes publicados en la carta.',
+      requiere_validacion_comercial: true,
+    };
+    if (proposals.length) opportunities.push({
+      establecimiento_id: row.id, nombre: row.nombre, municipio: row.ubicacion.municipio, direccion: row.ubicacion.direccion,
+      prioridad_geografica: row.prioridad_geografica, contacto: row.contacto,
+      numero_productos_uco_candidatos: proposals.length, estado_apertura_maps: row.google_maps.estado_negocio_observado ?? null,
+      propuestas: proposals, fuentes: row.fuentes,
+    });
   }
-  r.prospeccion_uco={estado:recommendations.length?'candidatos_detectados':r.productos.length?'sin_coincidencias_en_reglas':'pendiente_carta',productos_recomendados:recommendations,puntuacion:null,metodo:'reglas explícitas sobre nombres, descripciones e ingredientes publicados; revisión comercial requerida',requiere_validacion_comercial:true};
-  if(recommendations.length)opportunities.push({establecimiento_id:r.id,nombre:r.nombre,municipio:r.ubicacion.municipio,direccion:r.ubicacion.direccion,prioridad_geografica:r.prioridad_geografica,contacto:r.contacto,numero_productos_uco_candidatos:recommendations.length,estado_apertura_maps:r.google_maps.estado_negocio_observado??null,propuestas:recommendations,fuentes:r.fuentes});
- }
- opportunities.sort((a,b)=>a.prioridad_geografica-b.prioridad_geografica||b.numero_productos_uco_candidatos-a.numero_productos_uco_candidatos);
- await writeFile(path.join(dir,'oportunidades-uco.json'),JSON.stringify({fecha:'2026-11-10',alcance:'Candidatos derivados exclusivamente de las cartas recopiladas; no incluye demanda ni compras reales.',condiciones_precios:'El catálogo no declara moneda, IVA ni unidad de facturación. Se conserva el precio original sin convertirlo a €/kg ni calcular margen o ahorro.',total_establecimientos:opportunities.length,establecimientos:opportunities},null,2)+'\n');
- return {estado:'aportado_por_usuario',archivo:'catalogo-uco-2026.json',total:catalog.length,condiciones:'Moneda, IVA y unidad de facturación no declarados en la fuente.',productos:catalog};
+  opportunities.sort((a, b) => a.prioridad_geografica - b.prioridad_geografica ||
+    b.numero_productos_uco_candidatos - a.numero_productos_uco_candidatos);
+  return {
+    catalog: { estado: 'aportado_por_usuario', archivo: catalogFile, total: products.length, condiciones: terms, productos: products },
+    opportunities,
+  };
+}
+
+export async function matchCatalog(rows, dir) {
+  const { catalog, opportunities } = await analyzeCatalog(rows, dir);
+  await atomicJSON(path.join(dir, 'oportunidades-uco.json'), {
+    fecha: '2026-11-10',
+    alcance: 'Hipótesis comerciales basadas en las cartas recopiladas.',
+    condiciones_precios: catalog.condiciones,
+    total_establecimientos: opportunities.length,
+    establecimientos: opportunities,
+  });
+  return catalog;
 }

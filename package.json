@@ -3,12 +3,22 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22.1"
+  },
   "scripts": {
     "bot": "node bot.mjs",
+    "buscar": "node src/buscar.mjs",
     "plan": "node src/cli.mjs",
     "enlaces": "node src/cli.mjs --run",
     "cartas": "node src/cli.mjs --run --descargar-cartas",
+    "leer-cartas": "node src/leer-cartas.mjs",
+    "analizar-uco": "node scripts/analizar-alojamientos-uco.mjs",
     "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "pdfkit": "^0.20.2",
+    "sharp": "^0.35.5",
+    "tesseract.js": "^7.0.0"
   }
 }

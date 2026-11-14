@@ -1,0 +1,1041 @@
+{
+  "metadatos": {
+    "fecha_corte": "2026-11-14",
+    "alojamiento_base": "alojamientos-confirmados.json",
+    "catalogo_uco": {
+      "archivo": "catalogo-uco-2026.json",
+      "referencias": 370,
+      "condiciones": "Moneda, IVA y unidad de facturación sin especificar en el catálogo."
+    },
+    "cartas_texto_verificado": 2,
+    "alcance": "Cruce de cartas transcritas, revisadas a partir de fotos o publicadas en formato estructurado. Los encajes son candidatos para validar con cocina y compras."
+  },
+  "restaurantes_analizados": [
+    {
+      "id_catalogo": "qrcarta:408",
+      "registro_alojamiento": "H/2938",
+      "nombre": "Trasluz",
+      "cartas": [
+        {
+          "id": "qrcarta-menu",
+          "url": "https://www.qrcarta.com/restaurant/palma/trasluz/408/",
+          "consultado_el": "2026-11-10",
+          "metodo": "JSON-LD MenuItem"
+        }
+      ],
+      "total_elementos_carta": 134
+    },
+    {
+      "id_catalogo": "caib:R/7466",
+      "registro_alojamiento": "AG/373",
+      "nombre": "SON SABATER",
+      "cartas": [
+        {
+          "id": "cena-es-2026",
+          "url": "https://www.zafirohotels.com/info/SonSabater/HtmlCena/carta.html#Espa%C3%B1ol",
+          "consultado_el": "2026-11-10",
+          "metodo": "transcripcion_visual"
+        }
+      ],
+      "total_elementos_carta": 38
+    }
+  ],
+  "oportunidades": [
+    {
+      "id_catalogo": "caib:R/7466",
+      "registro_alojamiento": "AG/373",
+      "nombre": "SON SABATER",
+      "propuestas": [
+        {
+          "producto_uco": {
+            "referencia": "01050400",
+            "nombre": "PATATA PELADA ENTERA",
+            "formato": "3 KG.",
+            "precio_catalogo": 1.35,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "patata",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-3",
+              "plato": "Coulant de tortilla de patata",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-9",
+              "plato": "Ensaladilla de la Serra con sobrasada y yema curada",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-12",
+              "plato": "Costilla lacada al Vi de la Terra",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-13",
+              "plato": "Hamburguesa de angus a la parrilla",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-27",
+              "plato": "Patatas fritas caseras",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-31",
+              "plato": "Fingers de merluza con patatas fritas y ensalada",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-33",
+              "plato": "Escalope de pollo con patatas fritas y ensalada",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Validar variedad, calibre y corte.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "01050900",
+            "nombre": "PATATA PELADA Y CORTADA ESPAÑOLA",
+            "formato": "4 KG.",
+            "precio_catalogo": 1.35,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "patata",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-3",
+              "plato": "Coulant de tortilla de patata",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-9",
+              "plato": "Ensaladilla de la Serra con sobrasada y yema curada",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-12",
+              "plato": "Costilla lacada al Vi de la Terra",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-13",
+              "plato": "Hamburguesa de angus a la parrilla",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-27",
+              "plato": "Patatas fritas caseras",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-31",
+              "plato": "Fingers de merluza con patatas fritas y ensalada",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-33",
+              "plato": "Escalope de pollo con patatas fritas y ensalada",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Validar variedad, calibre y corte.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "01050901",
+            "nombre": "PATATA PELADA Y CORTADA ESPAÑOLA/CON PIEL",
+            "formato": "4 KG.",
+            "precio_catalogo": 1.35,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "patata",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-3",
+              "plato": "Coulant de tortilla de patata",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-9",
+              "plato": "Ensaladilla de la Serra con sobrasada y yema curada",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-12",
+              "plato": "Costilla lacada al Vi de la Terra",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-13",
+              "plato": "Hamburguesa de angus a la parrilla",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-27",
+              "plato": "Patatas fritas caseras",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-31",
+              "plato": "Fingers de merluza con patatas fritas y ensalada",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-33",
+              "plato": "Escalope de pollo con patatas fritas y ensalada",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Validar variedad, calibre y corte.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "01050600",
+            "nombre": "PATATA PELADA PATATÓ RIZOLADA",
+            "formato": "4 KG.",
+            "precio_catalogo": 1.55,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "patató",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-28",
+              "plato": "Patató crujiente con crème fraîche",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Validar calibre y elaboración.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "01050911",
+            "nombre": "PATATA PELADA PATATÓ RIZOLADA. Cor del Raiguer KM 0*",
+            "formato": "4 KG.",
+            "precio_catalogo": 1.55,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "patató",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-28",
+              "plato": "Patató crujiente con crème fraîche",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Validar calibre y elaboración.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "01011010",
+            "nombre": "PATATÓ 25 KG",
+            "formato": "25 KG.",
+            "precio_catalogo": 1.1,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "patató",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-28",
+              "plato": "Patató crujiente con crème fraîche",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Validar calibre y elaboración.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "02021123",
+            "nombre": "CEBOLLA PELADA ENTERA",
+            "formato": "5 KG.",
+            "precio_catalogo": 2.49,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "cebolla",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-4",
+              "plato": "Milanesa de berenjena ahumada",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-13",
+              "plato": "Hamburguesa de angus a la parrilla",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Confirmar si necesita cebolla blanca o morada y su presentación.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "02021203",
+            "nombre": "AJO PELADO",
+            "formato": "1 KG.",
+            "precio_catalogo": 4.7,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "ajo",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-30",
+              "plato": "Setas salteadas con ajo",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Confirmar formato y consumo.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "02040010",
+            "nombre": "ZANAHORIA ENTERA PELADA",
+            "formato": "1 KG.",
+            "precio_catalogo": 2.3,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "zanahoria",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-9",
+              "plato": "Ensaladilla de la Serra con sobrasada y yema curada",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Validar calibre y corte.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "02040190",
+            "nombre": "TOMATE DADO",
+            "formato": "2.5 KG.",
+            "precio_catalogo": 2.76,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "tomate",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-15",
+              "plato": "Nuestro canelón vegano con ceps",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "La carta no acredita corte en dado; validar uso y variedad, especialmente ramellet.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "09010161",
+            "nombre": "AGUACATE CUBOS CONG. 6 KG",
+            "formato": "6 KG.",
+            "precio_catalogo": 4.51,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "aguacate",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-8",
+              "plato": "Tartar de atún rojo",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-11",
+              "plato": "Ensalada de frutos rojos",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Alternativa congelada; confirmar si admite sustituir producto fresco o guacamole elaborado.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "09021099",
+            "nombre": "CÓCTEL DE SETAS BABY 6*1 KG. FINDUS",
+            "formato": "6 KG.",
+            "precio_catalogo": 6.17,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "setas",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-30",
+              "plato": "Setas salteadas con ajo",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Confirmar variedades: una mezcla no equivale a boletus o ceps.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "09021501",
+            "nombre": "SETAS DEL BOSQUE FINDUS",
+            "formato": "6 KG.",
+            "precio_catalogo": 5.21,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "setas",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-30",
+              "plato": "Setas salteadas con ajo",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Confirmar variedades: una mezcla no equivale a boletus o ceps.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "09100020",
+            "nombre": "FRUTAS DEL BOSQUE 10 KG",
+            "formato": "4*2.5 KG.",
+            "precio_catalogo": 4.2,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "frutos rojos",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-11",
+              "plato": "Ensalada de frutos rojos",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Confirmar uso de mezcla congelada; no equivale necesariamente a fruta fresca.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "09100070",
+            "nombre": "MELOCOTÓN CUBOS CONGELADO 10 KG",
+            "formato": "4*2.5 KG.",
+            "precio_catalogo": 3.34,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "melocotón",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-10",
+              "plato": "Burrata cremosa y melocotón al fuego",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-12",
+              "plato": "Costilla lacada al Vi de la Terra",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Confirmar uso de congelado en dados frente a pieza fresca a la brasa.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "11400007",
+            "nombre": "BASE SALSA DEMIGLACE S024",
+            "formato": "Cubo 3 kg",
+            "precio_catalogo": 7.17,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "demi-glace",
+          "tipo_encaje": "base_cocina",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-25",
+              "plato": "Salsa de vino tinto D.O. Pla i Llevant y romero",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            },
+            {
+              "plato_id": "son-cena-26",
+              "plato": "Salsa de gorgonzola",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Confirmar elaboración propia, dosificación y especificaciones.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "11400003",
+            "nombre": "BASE CALDO DE PESCADO DF012",
+            "formato": "Cubo 3 kg",
+            "precio_catalogo": 8.75,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "caldo de pescado",
+          "tipo_encaje": "base_cocina",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "son-cena-19",
+              "plato": "Salsa de cava y limón de Mallorca",
+              "carta_id": "cena-es-2026",
+              "fuente_id": "carta_cena"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Confirmar elaboración propia y dosificación.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "carta_cena",
+          "tipo": "carta_oficial_imagen",
+          "url": "https://www.zafirohotels.com/info/SonSabater/HtmlCena/images/CartaCenaSonSabater2026dig_ES.png?ver=1.0",
+          "consultado_el": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "id_catalogo": "qrcarta:408",
+      "registro_alojamiento": "H/2938",
+      "nombre": "Trasluz",
+      "propuestas": [
+        {
+          "producto_uco": {
+            "referencia": "01050400",
+            "nombre": "PATATA PELADA ENTERA",
+            "formato": "3 KG.",
+            "precio_catalogo": 1.35,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "patata",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "qr-408-5",
+              "plato": "Patatas Bravas",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            },
+            {
+              "plato_id": "qr-408-19",
+              "plato": "Patatas  confitdas - Guarnición de los principales",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            },
+            {
+              "plato_id": "qr-408-20",
+              "plato": "Puré de patatas - Guarnición de los principales",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Validar variedad, calibre y corte.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "01050900",
+            "nombre": "PATATA PELADA Y CORTADA ESPAÑOLA",
+            "formato": "4 KG.",
+            "precio_catalogo": 1.35,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "patata",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "qr-408-5",
+              "plato": "Patatas Bravas",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            },
+            {
+              "plato_id": "qr-408-19",
+              "plato": "Patatas  confitdas - Guarnición de los principales",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            },
+            {
+              "plato_id": "qr-408-20",
+              "plato": "Puré de patatas - Guarnición de los principales",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Validar variedad, calibre y corte.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "01050901",
+            "nombre": "PATATA PELADA Y CORTADA ESPAÑOLA/CON PIEL",
+            "formato": "4 KG.",
+            "precio_catalogo": 1.35,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "patata",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "qr-408-5",
+              "plato": "Patatas Bravas",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            },
+            {
+              "plato_id": "qr-408-19",
+              "plato": "Patatas  confitdas - Guarnición de los principales",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            },
+            {
+              "plato_id": "qr-408-20",
+              "plato": "Puré de patatas - Guarnición de los principales",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Validar variedad, calibre y corte.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "02021123",
+            "nombre": "CEBOLLA PELADA ENTERA",
+            "formato": "5 KG.",
+            "precio_catalogo": 2.49,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "cebolla",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "qr-408-9",
+              "plato": "Ensalada de tomate, ventresca, cebolla y alcaparras",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            },
+            {
+              "plato_id": "qr-408-14",
+              "plato": "Hamburguesa Palau  220 gr de carne de ternera, tomate, cebolla frita, lechuga, bacón, queso mahonés y salsa tártara",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Confirmar si necesita cebolla blanca o morada y su presentación.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "02040010",
+            "nombre": "ZANAHORIA ENTERA PELADA",
+            "formato": "1 KG.",
+            "precio_catalogo": 2.3,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "zanahoria",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "qr-408-47",
+              "plato": "Zumo Piña / Manzana / Melocotón / Zanahoria",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Validar calibre y corte.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "02040030",
+            "nombre": "LECHUGA ICEBERG 9 MM",
+            "formato": "1 KG.",
+            "precio_catalogo": 2.87,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "lechuga",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "qr-408-14",
+              "plato": "Hamburguesa Palau  220 gr de carne de ternera, tomate, cebolla frita, lechuga, bacón, queso mahonés y salsa tártara",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            }
+          ],
+          "validaciones_pendientes": [
+            "La carta no acredita variedad iceberg; validar variedad y corte.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "02040190",
+            "nombre": "TOMATE DADO",
+            "formato": "2.5 KG.",
+            "precio_catalogo": 2.76,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "tomate",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "qr-408-3",
+              "plato": "Jamón Ibérico con pan de cristal, tomate de ramallet y  aceite de oliva Arbequina",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            },
+            {
+              "plato_id": "qr-408-7",
+              "plato": "Salmojero con huevo y polvo de jamón ibérico",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            },
+            {
+              "plato_id": "qr-408-9",
+              "plato": "Ensalada de tomate, ventresca, cebolla y alcaparras",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            },
+            {
+              "plato_id": "qr-408-12",
+              "plato": "Mollete de pollo con champiñones, rúcula y tomate seco",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            },
+            {
+              "plato_id": "qr-408-14",
+              "plato": "Hamburguesa Palau  220 gr de carne de ternera, tomate, cebolla frita, lechuga, bacón, queso mahonés y salsa tártara",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            },
+            {
+              "plato_id": "qr-408-107",
+              "plato": "Chapata de tomate y jamón ibérico, acompañado con aceitunas mallorquinas y chips de vegetales",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            },
+            {
+              "plato_id": "qr-408-113",
+              "plato": "Bloody Mary",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            }
+          ],
+          "validaciones_pendientes": [
+            "La carta no acredita corte en dado; validar uso y variedad, especialmente ramellet.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "09010911",
+            "nombre": "CHAMPIÑÓN LAMINADO 4*2.5 KG.",
+            "formato": "4*2.5 KG.",
+            "precio_catalogo": 1.87,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "champiñón",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "qr-408-12",
+              "plato": "Mollete de pollo con champiñones, rúcula y tomate seco",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Alternativa congelada; confirmar aceptación y corte.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "09100070",
+            "nombre": "MELOCOTÓN CUBOS CONGELADO 10 KG",
+            "formato": "4*2.5 KG.",
+            "precio_catalogo": 3.34,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "melocotón",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "qr-408-47",
+              "plato": "Zumo Piña / Manzana / Melocotón / Zanahoria",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Confirmar uso de congelado en dados frente a pieza fresca a la brasa.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        },
+        {
+          "producto_uco": {
+            "referencia": "11900010",
+            "nombre": "BACON AHUMADO LONCHEADO FALGAS PIEZA (APROX 5 KG)",
+            "formato": "pc",
+            "precio_catalogo": 6.43,
+            "moneda": null,
+            "unidad_facturacion": null,
+            "iva_incluido": null,
+            "origen": "precios_uco_2026_definitivo.json"
+          },
+          "termino_detectado": "bacon",
+          "tipo_encaje": "ingrediente",
+          "estado": "candidato_por_validar",
+          "evidencias": [
+            {
+              "plato_id": "qr-408-14",
+              "plato": "Hamburguesa Palau  220 gr de carne de ternera, tomate, cebolla frita, lechuga, bacón, queso mahonés y salsa tártara",
+              "carta_id": "qrcarta-menu",
+              "fuente_id": "qrcarta"
+            }
+          ],
+          "validaciones_pendientes": [
+            "Confirmar corte, curación y gramaje.",
+            "Confirmar proveedor, consumo y condiciones comerciales."
+          ],
+          "no_demuestra_compra_actual": true
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "qrcarta",
+          "tipo": "carta_qrcarta",
+          "url": "https://www.qrcarta.com/restaurant/palma/trasluz/408/",
+          "consultado_el": "2026-11-10"
+        }
+      ]
+    }
+  ]
+}

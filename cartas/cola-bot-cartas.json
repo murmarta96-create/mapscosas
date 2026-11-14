@@ -1,6 +1,23 @@
 {
   "proveedor": "serpapi",
-  "generado_el": "2026-11-13T08:05:14.654Z",
-  "total": 0,
-  "restaurantes": []
+  "generado_el": "2026-11-14T14:35:10.861Z",
+  "total": 2,
+  "restaurantes": [
+    {
+      "id_caib": "R/6294",
+      "carpeta_relativa": "restaurantes/R%2F6294",
+      "place_id": null,
+      "data_id": "0x12979251b68fcf69:0x8b12fe3ace03091c",
+      "url": "https://www.google.com/maps/place/Restaurante+Pizzer%C3%ADa+Pla%C3%A7a+Vuit/data=!4m2!3m1!1s0x12979251b68fcf69:0x8b12fe3ace03091c",
+      "estado_descarga": "pendiente"
+    },
+    {
+      "id_caib": "R/7466",
+      "carpeta_relativa": "restaurantes/R%2F7466",
+      "place_id": null,
+      "data_id": "0x1297d3dba9d29cfb:0x2a8342058dd4625b",
+      "url": "https://www.google.com/maps/place/Restaurante+Son+Sabater+by+Zafiro/data=!4m2!3m1!1s0x1297d3dba9d29cfb:0x2a8342058dd4625b",
+      "estado_descarga": "pendiente"
+    }
+  ]
 }

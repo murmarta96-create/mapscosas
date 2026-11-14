@@ -1,145 +1,88 @@
-# Bot CAIB → Google Maps → Cartas, con SerpApi
+# Catálogo y cartas de Mallorca
 
-Proyecto independiente en JavaScript, sin dependencias npm. Requiere **Node.js 22 o posterior** y una clave de **SerpApi**. No utiliza la API ni la clave de Google Cloud.
+El catálogo reúne restauración y ocio con los alojamientos que tienen restaurante o bufé propio confirmado. Usa las Signaturas del GOIB como identificadores, por ejemplo `R/6294`. [Registro de restauración y entretenimiento](https://intranet.caib.es/opendatacataleg/es/dataset/empreses-restauracio-entreteniment-mallorca) · [Registro de alojamientos](https://intranet.caib.es/opendatacataleg/es/dataset/allotjaments-turistics-mallorca)
 
-El [archivo del chat](docs/ARCHIVO-DEL-CHAT.md) describe los datos, imágenes y scripts anteriores que también se conservan en este repositorio. El punto de entrada del bot actual sigue siendo `bot.mjs`.
+## Ejecutar
 
-**Estado actual: preparado, sin búsquedas reales ni descargas de cartas ejecutadas.** Las pruebas utilizan datos ficticios. Ejecutar sin opciones solo genera archivos locales a partir del registro CAIB ya descargado.
-
-## Configuración
-
-Obtén la clave en tu [cuenta de SerpApi](https://serpapi.com/manage-api-key). En PowerShell:
+Con Node.js 22.1 o posterior, instala las dependencias y genera el catálogo local.
 
 ```powershell
-cd "C:\Users\marta.mur\Documents\mcp-rrss\caib-cartas"
-if (!(Test-Path .env)) { Copy-Item .env.example .env }
-notepad .env
+npm ci
+npm run plan
+npm run buscar -- "plaça vuit"
 ```
 
-Completa y guarda:
-
-```dotenv
-SERPAPI_API_KEY=TU_CLAVE_DE_SERPAPI
-```
-
-Si ya existía un `.env` de una configuración anterior, añade esta variable. No se convierte una clave de Google Cloud en una de SerpApi. `.env` está excluido de Git; no publiques su contenido.
-
-## Modos separados
-
-### 1. Preparar los datos sin consultar SerpApi
+Para consultar SerpApi, copia `.env.example` a `.env` y rellena `SERPAPI_API_KEY`. También puedes definir la variable de entorno. `npm run cartas` procesa todo el catálogo y actualiza sus dos archivos al terminar el lote.
 
 ```powershell
-node bot.mjs
+npm run cartas
+npm run cartas -- --solo-restaurantes --id "R/6294"
+npm run cartas -- --alojamientos
 ```
 
-Lee `entrada/caib.geojson` y genera los JSON de planificación, el índice por ID y la cola de descargas. No consulta fichas, categorías ni cartas, ni descarga imágenes. Los enlaces de ficha siguen en `null` hasta localizar cada establecimiento.
+`--id AG/373` procesa las fichas de restauración vinculadas al alojamiento. Para los alojamientos sin ficha vinculada, el bot usa el primer nombre de restaurante documentado o el nombre del alojamiento. `--municipio`, `--limite` y `--output ruta` acotan el trabajo o cambian el destino. `npm run enlaces` actualiza las fichas de Maps. `node bot.mjs --actualizar-caib` descarga el GeoJSON oficial.
 
-Para actualizar únicamente el registro público del Govern:
+## Buscar y abrir cartas
+
+`cartas/catalogo-mallorca.csv` contiene el catálogo para Excel. Ábrelo como UTF-8 con separador `;` e importa **Código postal** como texto. Las primeras columnas son **Nombre**, **Carta o menú** y **Google Maps**. Cada ruta de PDF se guarda junto al enlace de la ficha de Maps de origen. Si hay varias cartas en una fila, las rutas y enlaces se muestran en el mismo orden. Las rutas son relativas a `cartas/`. `cartas/catalogo-mallorca.json` guarda cada pareja de PDF y enlace por separado.
+
+Los locales vinculados a un alojamiento se agrupan en su fila. El catálogo también reúne las licencias de restauración con el mismo nombre, dirección con número, municipio, estado y titular. Las Signaturas y categorías vinculadas aparecen en sus propias columnas. Cada perfil de restauración puede aportar su propio PDF.
 
 ```powershell
-node bot.mjs --actualizar-caib
+npm run buscar -- "palma carrer marina"
+npm run buscar -- "R/6294"
+npm run buscar -- --output "D:\datos\cartas" "R/6294"
 ```
 
-Ese comando descarga exclusivamente el GeoJSON del CAIB. También se acepta `--input C:\datos\caib.geojson` para usar otra copia del mismo formato.
-
-### 2. Localizar fichas, sin consultar cartas
-
-**No ejecutado durante la preparación.** Cuando decidas comenzar, una prueba pequeña sería:
-
-```powershell
-node --env-file=.env bot.mjs --run --limite 5 --max-api-requests 5
-```
-
-`--run` llama al motor `google_maps` de SerpApi para buscar cada establecimiento. No llama al motor de fotos. Compara nombre, dirección y coordenadas con el CAIB y deja los casos dudosos para revisión. Si lo identifica, guarda `place_id`, `data_id` y un enlace de Maps anclado a la identidad encontrada.
-
-El enlace se construye con el `place_id` devuelto por SerpApi. Si no hay `place_id`, se obtiene el CID de `data_cid` o de la parte correspondiente del `data_id`. No se considera una URL de búsqueda por nombre como una ficha verificada. `url_origen` identifica el método empleado.
-
-Sin `--limite` ni filtros recorre todos los registros del CAIB, en su orden original. La configuración por defecto admite hasta 100 intentos API por ejecución; al alcanzarlos guarda el avance y termina con código 2. Repite el comando para continuar con los pendientes. Ajusta ese techo a tu cuota y presupuesto antes de lanzar toda la lista.
-
-### 3. Descargar fotos de Carta, solo con autorización explícita en el comando
-
-**Preparado para más adelante; no ejecutado.** La descarga requiere ambas opciones:
-
-```powershell
-node --env-file=.env bot.mjs --run --descargar-cartas --limite 5 --max-api-requests 30
-```
-
-Primero localiza las fichas seleccionadas. Si esa fase no se detiene por cuota o error global, procesa las fichas verificadas que tienen `data_id`:
-
-1. Consulta `google_maps_photos` para descubrir las categorías.
-2. Busca la categoría `Menu`, `Menú` o `Carta` y usa la ID devuelta para ese local.
-3. Consulta solo esa categoría y recorre `next_page_token` hasta agotarla.
-4. Descarga las imágenes originales, valida su contenido y conserva origen y autor cuando esté disponible.
-
-Las fotos generales de la llamada de descubrimiento nunca se descargan. No se utiliza una categoría fija que pudiera corresponder a otra sección. Si el proveedor no devuelve categorías, se registra un error reintentable; si devuelve categorías sin Carta, queda `sin_seccion_carta`.
-
-No se extraen platos, precios ni texto por OCR: este bot guarda las fotos de la sección Carta. La clasificación y la antigüedad de las fotografías dependen de Maps y del proveedor.
-
-## Organización por ID del CAIB
+`cartas/maps-por-id.json` es el índice de consulta. Guarda nombre, dirección original, calle y número cuando constan, código postal, municipio, coordenadas, enlace de Maps, web y ruta del PDF cuando están disponibles. Las fichas verificadas en el archivo del proyecto se reutilizan si coinciden con el registro actual. Las fichas pendientes tienen un enlace de búsqueda. La consulta por número de registro de un alojamiento muestra también los enlaces de sus restaurantes vinculados.
 
 ```text
+entrada/
+  caib.geojson
+  fuente.json
 cartas/
-  plan-enlaces.json
-  enlaces-google-maps.json
   maps-por-id.json
-  cola-bot-cartas.json
-  resumen-enlaces.json
-  resumen-cartas.json             # solo después de activar la fase de fotos
-  restaurantes/
-    R%2F6294/
-      caib.json
-      google-maps.json
-      manifest-cartas.json        # solo al procesar las fotos
-      carta-<identificador>.jpg
+  restaurantes/R%2F6294/
+    caib.json
+    google-maps.json
+    manifest-cartas.json
+    carta-<id-foto>.jpg
+    carta.pdf
 ```
 
-La columna `Signatura` identifica los registros. La ID original `R/6294` se conserva en los JSON. Windows no admite `/` dentro de un nombre de carpeta, por lo que se codifica reversiblemente como `R%2F6294`. No se inventan IDs: si faltan o se repiten, el programa se detiene antes de consultar la API.
+Los JSON de planificación, enlaces, cola y resúmenes permiten consultar el avance. El manifiesto guarda las URLs originales de las fotos y el cursor de la última página procesada. Cada foto de Menú ocupa una página del PDF. La búsqueda local funciona con archivos guardados y admite mayúsculas y acentos indistintamente.
 
-`maps-por-id.json` está indexado por la ID exacta del CAIB:
+## Cobertura y reanudación
 
-```json
-{
-  "R/6294": {
-    "nombre": "RESTAURANT PLAÇA VUIT",
-    "enlace_maps": null,
-    "place_id": null,
-    "data_id": null,
-    "estado": "pendiente",
-    "carpeta_relativa": "restaurantes/R%2F6294"
-  }
-}
-```
+- SerpApi filtra directamente por la categoría Menú, `CgIYIQ`. El PDF contiene las fotos que Maps devuelve para esa categoría. `sin_seccion_carta` indica que esa consulta no devolvió fotos utilizables de la categoría. [Documentación de Google Maps Photos](https://serpapi.com/google-maps-photos-api)
+- `--max-api-requests` limita los intentos de búsqueda y fotos por ejecución. `--max-pages` limita las páginas de fotos por local y ejecución. Repitiendo el comando, el bot continúa desde el cursor guardado y reutiliza las imágenes descargadas.
+- Si se borra el PDF, repetir el comando permite regenerarlo con las fotos guardadas. `--reintentar-finales` vuelve a consultar también los estados terminados. `requiere_revision` identifica coincidencias dudosas de Maps.
+- `Ctrl+C` guarda el avance. Si una ejecución se cierra de golpe y deja `.enlaces.lock`, comprueba que el proceso haya terminado antes de retirar el archivo.
 
-`enlace_maps` se rellena al verificar la ficha. `enlace_busqueda` es independiente. El JSON global conserva todos los registros aunque se ejecute con filtros. La cola de fotos incluye solo fichas verificadas con un `data_id` utilizable.
+## Alojamientos de Mallorca
 
-## Filtros, límites y reanudación
+`data/alojamientos-mallorca/alojamientos-confirmados.json` es la lista comercial. Cada ficha tiene una fuente revisada que documenta un restaurante o un bufé del alojamiento, con fecha de consulta. Los servicios de bufé sin documentar quedan como `null`.
 
-- `--municipio "PALMA"`: limita el municipio.
-- `--solo-restaurantes`: selecciona el grupo `Restaurant`.
-- `--id "R/6294"`: selecciona una ID exacta.
-- `--limite 5`: selecciona los primeros cinco del filtro, no los cinco siguientes pendientes.
-- `--max-api-requests 100`: techo de intentos API compartido entre búsquedas y fotos, incluidos reintentos. No equivale a euros ni garantiza que encaje en un plan gratuito.
-- `--delay-ms 1000`: pausa entre llamadas; ajusta también los límites horarios de tu plan.
-- `--max-pages 100`: techo de páginas de Carta por local. Al alcanzarlo queda `parcial`; para avanzar más allá hay que aumentarlo.
-- `--output D:\datos\cartas`: cambia la carpeta de salida.
-- `--reintentar-finales`: vuelve a consultar estados terminados, sin borrar archivos.
-
-Los registros resueltos se omiten al reanudar. Los errores, interrupciones y resultados parciales se reintentan. Para las fotos se vuelve al principio de la categoría porque los cursores pueden caducar, pero se omiten las imágenes ya guardadas. Si falta un archivo descargado, se intenta recuperarlo. Un cambio de ficha no mezcla automáticamente fotos de dos establecimientos: requiere revisión.
-
-Ctrl+C conserva el avance. Un fallo de autenticación, saldo o cuota detiene el lote; no se siguen consumiendo consultas. `.enlaces.lock` impide dos ejecuciones simultáneas sobre la misma salida. Tras un apagado brusco puede quedar ese bloqueo: verifica que no haya otro proceso antes de retirarlo manualmente.
-
-Al migrar desde una salida antigua de Google Places, los JSON originales por establecimiento no se borran. La planificación de SerpApi los deja pendientes para no omitir la obtención del `data_id` necesario. La descarga de fotos sigue desactivada.
-
-## Pruebas locales
+`data/alojamientos-mallorca/alojamientos.json` conserva el cruce de los 1.874 registros del GOIB con el provisional, las consultas automáticas y las revisiones individuales. Las fichas descartadas conservan su motivo. Las fichas que comparten restauración apuntan a una ficha principal. Las coincidencias confirmadas con la lista anterior reutilizan sus identificadores.
 
 ```powershell
-npm test
+python scripts/generar-alojamientos.py data/alojamientos-mallorca/consultas-automaticas.jsonl
 ```
 
-Se utilizan respuestas de API simuladas, imágenes ficticias y carpetas temporales. No se necesita clave ni se consulta SerpApi. Se comprueban identificación, URLs por ID, límites, errores, paginación de Carta, exclusión de fotos generales y reanudación.
+## Leer cartas y cruzar con UCO
 
-Documentación de SerpApi consultada el 13 de noviembre de 2026:
+```powershell
+npm run leer-cartas -- --id "R/7466"
+npm run leer-cartas -- --id "R/7466" --segmentar
+npm run analizar-uco
+```
 
-- [Google Maps API: búsqueda e identificadores](https://serpapi.com/google-maps-api)
-- [Google Maps Photos API: categorías y paginación](https://serpapi.com/google-maps-photos-api)
-- [Registro oficial del CAIB](https://intranet.caib.es/opendatacataleg/es/dataset/empreses-restauracio-entreteniment-mallorca/resource/2bd0216c-e472-46a9-82bd-eda6e7e56f72)
+El OCR lee las fotos descargadas y guarda `lectura-carta.json` con texto por foto, bloques, enlace original y confianza. Descarga los modelos de español, catalán e inglés la primera vez. `--idiomas` elige los idiomas y `--output` indica otra carpeta de cartas.
+
+`--segmentar` usa la adaptación del código adjunto. Envía a OpenAI el texto de cada foto y guarda las secciones y palabras clave junto al OCR original. Los rangos y palabras clave se comprueban contra ese texto. Este paso requiere `OPENAI_API_KEY` en `.env`. El OCR y sus secciones quedan pendientes de cotejo con la foto. [Documentación de salidas estructuradas](https://developers.openai.com/api/docs/guides/structured-outputs)
+
+El análisis UCO cruza las cartas transcritas o estructuradas del catálogo anterior con los alojamientos confirmados. Para agregar una carta de Google Maps, coteja el OCR con las fotos y guarda `carta-revisada.json` junto a `lectura-carta.json`. Incluye `fecha_revision` con formato `AAAA-MM-DD` y `platos` con `nombre`, `pagina`, `sha256` de la foto que figura en la lectura e `ingredientes_explicitos` cuando consten. Cada propuesta enlaza su carta o foto y cita la referencia UCO. El resultado queda en `data/alojamientos-mallorca/oportunidades-uco.json`.
+
+`data/alojamientos-mallorca/carta-son-sabater-fuente-oficial.pdf` se preparó con la imagen publicada en la [web de Zafiro](https://www.zafirohotels.com/info/SonSabater/HtmlCena/carta.html#Espa%C3%B1ol). La descarga de Google Maps utiliza su propio manifiesto en `cartas/`.
+
+Ejecuta `npm test` para verificar el flujo con SerpApi simulado. Los [scripts y datos anteriores](docs/ARCHIVO-DEL-CHAT.md) forman parte del archivo del proyecto.
